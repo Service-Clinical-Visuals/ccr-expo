@@ -28,7 +28,7 @@ const Hero = () => {
 
           {/* Bottom Content Area: 15% above bottom of screen, constrained to xl:max-w-[70%] */}
           <div
-            className="relative z-20 w-full max-w-full xl:max-w-[70%] text-left space-y-3 sm:space-y-4 min-[2500px]:space-y-6 min-[3800px]:space-y-8 pointer-events-auto pb-[12vh] sm:pb-[15vh]"
+            className="relative z-20 w-full max-w-full xl:max-w-[70%] text-left space-y-3 sm:space-y-4 min-[2500px]:space-y-6 min-[3800px]:space-y-8 pointer-events-auto pb-[12vh] sm:pb-[5vh]"
             data-aos="fade-up"
             data-aos-delay="300"
           >
