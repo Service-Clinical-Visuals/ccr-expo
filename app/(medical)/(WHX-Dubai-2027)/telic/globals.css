@@ -1,0 +1,261 @@
+/**
+ * TELIC GLOBAL STYLES & RESPONSIVE ARCHITECTURE
+ *
+ * 1. FLUID REM TYPOGRAPHY SYSTEM:
+ *    - Base typography (h1-h4, p, li, span, button) uses REM units calculated from root 16px.
+ *    - Scaled across standardized viewport media queries:
+ *      * Small Mobile (<=480px): ~0.7x scale multiplier
+ *      * Mobile Landscape (481px-767px): ~0.8x scale multiplier
+ *      * Tablet (768px-1035px): ~0.9x scale multiplier
+ *      * Laptop (1036px-1279px): ~0.95x scale multiplier
+ *      * Desktop (1280px-2499px): 1.0x baseline (DM Sans headings, Inter body)
+ *      * Ultra-wide (2500px-3799px): ~1.5x scale multiplier
+ *      * 4K (>=3800px): ~2.0x scale multiplier
+ *
+ * 2. PERCENTAGE-BASED RESPONSIVE CONTAINER (`.custom-container`):
+ *    - Width: 100% with auto horizontal margins (`mx-auto`).
+ *    - Max-width: 90% on small mobile, 92% on mobile landscape, 90% on tablet/laptop/desktop/4K, 85% on ultra-wide.
+ *    - Content measure: Headings and intro text blocks apply `w-full max-w-full xl:max-w-[70%]` where appropriate.
+ *
+ * 3. MEDIA & VIDEO RATIO:
+ *    - Uses `aspect-video` (16:9) or `aspect-[16/10]` with `object-cover` to prevent layout shift.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..800;1,9..40,400..800&family=Inter:wght@300;400;500;600;700;800&display=swap');
+@import "tailwindcss";
+@import "aos/dist/aos.css";
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #333333;
+  --muted-foreground: #4B5563;
+  --surface-muted: #F4F4F4;
+  --font-primary: var(--font-dm-sans, 'DM Sans'), 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-inter, 'Inter'), 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-primary: #F36429;
+  --color-primary-hover: #D9531E;
+  --color-secondary: #333333;
+  --color-secondary-hover: #1F2937;
+  --color-muted: #4B5563;
+  --color-surface: #F4F4F4;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  /* Large-screen breakpoints in rem so they sort after Tailwind's built-in (rem) ones */
+  --breakpoint-2k: 156.25rem; /* 2500px */
+  --breakpoint-4k: 237.5rem; /* 3800px */
+  --font-primary: var(--font-dm-sans, 'DM Sans'), 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-inter, 'Inter'), 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+.telic-fonts {
+  --font-primary: var(--font-dm-sans), 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif !important;
+}
+
+.font-primary { font-family: var(--font-dm-sans), 'DM Sans', ui-sans-serif, system-ui, sans-serif !important; }
+.font-secondary { font-family: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif !important; }
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+button, input, select, textarea {
+  font-family: inherit;
+}
+
+.custom-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Responsive Section Grids (Tablet up to 1035px, Desktop from 1036px) */
+.divisions-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.updates-grid {
+  display: grid;
+  grid-template-columns: repeat(1, minmax(0, 1fr));
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.footer-brand-col {
+  grid-column: span 2 / span 2;
+}
+.footer-shop-col {
+  grid-column: span 2 / span 2;
+}
+.footer-newsletter-col {
+  grid-column: span 2 / span 2;
+}
+
+@media (min-width: 481px) and (max-width: 767px) {
+  .divisions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-brand-col { grid-column: span 2 / span 2; }
+  .footer-shop-col { grid-column: span 1 / span 1; }
+  .footer-newsletter-col { grid-column: span 1 / span 1; }
+}
+
+@media (min-width: 768px) and (max-width: 1035px) {
+  .divisions-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .updates-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (min-width: 768px) and (max-width: 1300px) {
+  .footer-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .footer-brand-col { grid-column: span 1 / span 1; }
+  .footer-shop-col { grid-column: span 1 / span 1; }
+  .footer-newsletter-col { grid-column: span 2 / span 2; }
+}
+
+@media (min-width: 1036px) {
+  .divisions-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .updates-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+}
+
+@media (min-width: 1301px) {
+  .footer-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+  .footer-brand-col { grid-column: span 1 / span 1; }
+  .footer-shop-col { grid-column: span 1 / span 1; }
+  .footer-newsletter-col { grid-column: span 1 / span 1; }
+}
+
+/* Base Typography (Desktop: 1280px - 2499px) */
+h1 { font-size: 2.25rem; /* 36px */ line-height: 1.33; font-weight: 700; font-family: var(--font-dm-sans), 'DM Sans', sans-serif !important; }
+h2 { font-size: 1.75rem; /* 28px */ line-height: 1.29; font-weight: 700; font-family: var(--font-dm-sans), 'DM Sans', sans-serif !important; }
+h3 { font-size: 1.25rem; /* 20px */ line-height: 1.6; font-weight: 700; font-family: var(--font-dm-sans), 'DM Sans', sans-serif !important; }
+h4 { font-size: 1.0625rem; /* 17px */ line-height: 1.65; font-weight: 700; font-family: var(--font-inter), 'Inter', sans-serif !important; }
+p, li { font-size: 1.0625rem; /* 17px */ line-height: 1.65; font-weight: 400; font-family: var(--font-inter), 'Inter', sans-serif !important; }
+span { font-size: 0.875rem; /* 14px */ font-family: var(--font-inter), 'Inter', sans-serif; }
+.eyebrow { font-size: 1.0625rem; /* 17px */ line-height: 1.65; font-weight: 700; text-transform: uppercase; font-family: var(--font-inter), 'Inter', sans-serif !important; }
+.navbar { font-size: 1.0625rem; /* 17px */ line-height: 1.65; font-weight: 400; font-family: var(--font-inter), 'Inter', sans-serif !important; }
+.navbar span { font-size: inherit !important; font-family: inherit !important; }
+.footer-heading { font-size: 1.25rem; /* 20px */ line-height: 1.6; font-weight: 700; font-family: var(--font-dm-sans), 'DM Sans', sans-serif !important; }
+.footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1.0625rem; /* 17px */ line-height: 1.65; font-weight: 400; font-family: var(--font-inter), 'Inter', sans-serif !important; }
+.footer-body span { font-size: inherit !important; }
+.button { font-size: 0.9375rem; /* 15px */ line-height: 1.2; font-weight: 600; font-family: var(--font-inter), 'Inter', sans-serif !important; }
+
+/* Small Mobile (up to 480px) — ~0.7x */
+@media (max-width: 480px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 1.575rem; /* 25.2px */ }
+  h2 { font-size: 1.25rem; /* 20px */ }
+  h3 { font-size: 0.9375rem; /* 15px */ }
+  h4 { font-size: 0.75rem; /* 12px */ }
+  p, li { font-size: 0.75rem; /* 12px */ }
+  span { font-size: 0.625rem; /* 10px */ }
+  .eyebrow { font-size: 0.75rem; }
+  .navbar { font-size: 0.75rem; }
+  .footer-heading { font-size: 0.9375rem; }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.75rem; }
+  .button { font-size: 0.75rem; }
+}
+
+/* Mobile Landscape (481px - 767px) — ~0.8x */
+@media (min-width: 481px) and (max-width: 767px) {
+  .custom-container { max-width: 92%; }
+  h1 { font-size: 1.8rem; /* 28.8px */ }
+  h2 { font-size: 1.4rem; /* 22.4px */ }
+  h3 { font-size: 1rem; /* 16px */ }
+  h4 { font-size: 0.85rem; /* 13.6px */ }
+  p, li { font-size: 0.85rem; /* 13.6px */ }
+  span { font-size: 0.7rem; /* 11.2px */ }
+  .eyebrow { font-size: 0.85rem; }
+  .navbar { font-size: 0.85rem; }
+  .footer-heading { font-size: 1rem; }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.85rem; }
+  .button { font-size: 0.8125rem; }
+}
+
+/* Tablet (768px - 1035px) — ~0.9x */
+@media (min-width: 768px) and (max-width: 1035px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 2.025rem; /* 32.4px */ }
+  h2 { font-size: 1.575rem; /* 25.2px */ }
+  h3 { font-size: 1.125rem; /* 18px */ }
+  h4 { font-size: 0.95625rem; /* 15.3px */ }
+  p, li { font-size: 0.95625rem; /* 15.3px */ }
+  span { font-size: 0.7875rem; /* 12.6px */ }
+  .eyebrow { font-size: 0.95625rem; }
+  .navbar { font-size: 0.95625rem; }
+  .footer-heading { font-size: 1.125rem; }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.95625rem; }
+  .button { font-size: 0.875rem; }
+}
+
+/* Laptop (1036px - 1279px) — ~0.95x */
+@media (min-width: 1036px) and (max-width: 1279px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 2.1375rem; /* 34.2px */ }
+  h2 { font-size: 1.6625rem; /* 26.6px */ }
+  h3 { font-size: 1.1875rem; /* 19px */ }
+  h4 { font-size: 1rem; /* 16px */ }
+  p, li { font-size: 1rem; /* 16px */ }
+  span { font-size: 0.83rem; /* 13.3px */ }
+  .eyebrow { font-size: 1rem; }
+  .navbar { font-size: 1rem; }
+  .footer-heading { font-size: 1.1875rem; }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1rem; }
+  .button { font-size: 0.9rem; }
+}
+
+/* Desktop (1280px - 2499px) */
+@media (min-width: 1280px) and (max-width: 2499px) {
+  .custom-container { max-width: 90%; }
+}
+
+/* Ultra-wide (2500px - 3799px) — ~1.5x */
+@media (min-width: 2500px) and (max-width: 3799px) {
+  .custom-container { max-width: 85%; }
+  h1 { font-size: 3.375rem; /* 54px */ }
+  h2 { font-size: 2.625rem; /* 42px */ }
+  h3 { font-size: 1.875rem; /* 30px */ }
+  h4 { font-size: 1.6rem; /* 25.6px */ }
+  p, li { font-size: 1.6rem; /* 25.6px */ }
+  span { font-size: 1.3125rem; /* 21px */ }
+  .eyebrow { font-size: 1.6rem; }
+  .navbar { font-size: 1.6rem; }
+  .footer-heading { font-size: 1.875rem; }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1.6rem; }
+  .button { font-size: 1.4rem; }
+}
+
+/* 4K (3800px and above) — ~2.0x */
+@media (min-width: 3800px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 4.5rem; /* 72px */ }
+  h2 { font-size: 3.5rem; /* 56px */ }
+  h3 { font-size: 2.5rem; /* 40px */ }
+  h4 { font-size: 2.125rem; /* 34px */ }
+  p, li { font-size: 2.125rem; /* 34px */ }
+  span { font-size: 1.75rem; /* 28px */ }
+  .eyebrow { font-size: 2.125rem; }
+  .navbar { font-size: 2.125rem; }
+  .footer-heading { font-size: 2.5rem; }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 2.125rem; }
+  .button { font-size: 1.875rem; }
+}
