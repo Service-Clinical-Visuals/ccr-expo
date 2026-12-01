@@ -52,7 +52,7 @@ export default function Footer() {
           <div className="footer-brand-col flex flex-col gap-6 sm:gap-8 2k:gap-12 4k:gap-16 min-[1301px]:self-center">
             <Link href="#home" className="inline-block overflow-visible" aria-label="Telic Group Home">
               <img
-                src="/medical/telic/footer_logo.png"
+                src="/medical/telic/footer_logo.webp"
                 alt="Telic Group Logo"
                 className="h-12 sm:h-14 xl:h-[76px] 2k:h-[114px] 4k:h-[164px] w-auto object-contain transform scale-100 md:scale-110 min-[1301px]:scale-125 2k:scale-135 4k:scale-150 origin-left transition-transform"
               />

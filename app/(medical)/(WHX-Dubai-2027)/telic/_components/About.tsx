@@ -32,7 +32,7 @@ export default function About() {
             {/* Main Image */}
             <div className="relative z-10 w-full aspect-[763/574] rounded-[11px] 2k:rounded-[18px] 4k:rounded-[24px] overflow-hidden shadow-md bg-white group">
               <img
-                src="/medical/telic/about.png"
+                src="/medical/telic/about.webp"
                 alt="Telic Group medical device production and quality testing"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />

@@ -11,16 +11,16 @@ import "swiper/css";
 import "swiper/css/pagination";
 
 const products = [
-  { title: "Open Surgery", image: "/medical/rudolf-medical/p1.png", link: "#products" },
-  { title: "ENT", image: "/medical/rudolf-medical/p2.png", link: "#products" },
-  { title: "NEURO BASIC", image: "/medical/rudolf-medical/p3.png", link: "#products" },
-  { title: "Laparoscopy", image: "/medical/rudolf-medical/p4.png", link: "#products" },
-  { title: "Endo Gynecology", image: "/medical/rudolf-medical/p5.png", link: "#products" },
-  { title: "Endo Urology", image: "/medical/rudolf-medical/p6.png", link: "#products" },
-  { title: "Arthroscopy", image: "/medical/rudolf-medical/p7.png", link: "#products" },
-  { title: "Endoscopy Tower", image: "/medical/rudolf-medical/p8.png", link: "#products" },
-  { title: "Container", image: "/medical/rudolf-medical/p9.png", link: "#products" },
-  { title: "SET Recommendations", image: "/medical/rudolf-medical/p10.png", link: "#products" },
+  { title: "Open Surgery", image: "/medical/rudolf-medical/p1.webp", link: "#products" },
+  { title: "ENT", image: "/medical/rudolf-medical/p2.webp", link: "#products" },
+  { title: "NEURO BASIC", image: "/medical/rudolf-medical/p3.webp", link: "#products" },
+  { title: "Laparoscopy", image: "/medical/rudolf-medical/p4.webp", link: "#products" },
+  { title: "Endo Gynecology", image: "/medical/rudolf-medical/p5.webp", link: "#products" },
+  { title: "Endo Urology", image: "/medical/rudolf-medical/p6.webp", link: "#products" },
+  { title: "Arthroscopy", image: "/medical/rudolf-medical/p7.webp", link: "#products" },
+  { title: "Endoscopy Tower", image: "/medical/rudolf-medical/p8.webp", link: "#products" },
+  { title: "Container", image: "/medical/rudolf-medical/p9.webp", link: "#products" },
+  { title: "SET Recommendations", image: "/medical/rudolf-medical/p10.webp", link: "#products" },
 ];
 
 /**

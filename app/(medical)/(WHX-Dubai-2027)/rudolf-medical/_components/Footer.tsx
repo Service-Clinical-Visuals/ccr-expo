@@ -49,7 +49,7 @@ const Footer = () => {
               className="inline-block overflow-visible"
             >
               <img
-                src="/medical/rudolf-medical/logo.png"
+                src="/medical/rudolf-medical/logo.webp"
                 alt="RUDOLF Medical Logo"
                 className="h-7 sm:h-9 2k:h-14 4k:h-20 w-auto max-w-[75%] lg:max-w-none object-contain transform scale-115 sm:scale-125 lg:scale-135 2k:scale-150 4k:scale-165 origin-left transition-transform"
               />

@@ -51,7 +51,7 @@ export default function Quality() {
           <div className="w-full min-[1301px]:w-1/2" data-aos="fade-right">
             <div className="relative w-full aspect-[820/651] rounded-[11px] 2k:rounded-[18px] 4k:rounded-[24px] overflow-hidden shadow-md group">
               <img
-                src="/medical/telic/quality.png"
+                src="/medical/telic/quality.webp"
                 alt="Quality control in Telic medical devices facility"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />

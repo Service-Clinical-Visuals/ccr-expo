@@ -80,7 +80,7 @@ export default function Header() {
             aria-label="Telic Group Home"
           >
             <img
-              src="/medical/telic/logo.png"
+              src="/medical/telic/logo.webp"
               alt="Telic Group Logo"
               className="h-8 sm:h-9 md:h-10 lg:h-11 xl:h-[50px] 2k:h-[76px] 4k:h-[110px] w-auto object-contain"
             />

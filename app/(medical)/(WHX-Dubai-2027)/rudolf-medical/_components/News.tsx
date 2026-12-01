@@ -7,7 +7,7 @@ import { LongArrowIcon } from "./Button";
 
 const newsItems = [
   {
-    image: "/medical/rudolf-medical/s1.png",
+    image: "/medical/rudolf-medical/s1.webp",
     date: "NOV 28, 2025",
     title: "Happy Thanksgiving!",
     excerpt:
@@ -15,7 +15,7 @@ const newsItems = [
     href: "#news",
   },
   {
-    image: "/medical/rudolf-medical/s2.png",
+    image: "/medical/rudolf-medical/s2.webp",
     date: "NOV 25, 2025",
     title: "Greetings from India!",
     excerpt:
@@ -23,7 +23,7 @@ const newsItems = [
     href: "#news",
   },
   {
-    image: "/medical/rudolf-medical/s3.png",
+    image: "/medical/rudolf-medical/s3.webp",
     date: "NOV 19, 2025",
     title: "Tradition Meets Precision. Partnerships That Last.",
     excerpt:
@@ -31,7 +31,7 @@ const newsItems = [
     href: "#news",
   },
   {
-    image: "/medical/rudolf-medical/s4.png",
+    image: "/medical/rudolf-medical/s4.webp",
     date: "NOV 17 - 20, 2025",
     title: "MEDICA 2025: Discover the NewRUDOLF",
     excerpt:
@@ -44,7 +44,7 @@ const newsItems = [
  * News Section
  *
  * 4-column grid on desktop (>=1036px), 2-column on tablet (768px-1035px),
- * 1-column on mobile, using `s1.png`–`s4.png`.
+ * 1-column on mobile, using `s1.webp`–`s4.webp`.
  */
 const News = () => {
   return (

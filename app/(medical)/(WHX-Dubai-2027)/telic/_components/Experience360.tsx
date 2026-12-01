@@ -8,7 +8,7 @@ export default function Experience360() {
   return (
     <section
       id="experience-360"
-      className="w-full py-16 xl:py-24 2k:py-32 4k:py-44 bg-[#F4F4F4] bg-[url('/medical/telic/bg.png')] bg-cover bg-center bg-no-repeat overflow-hidden"
+      className="w-full py-16 xl:py-24 2k:py-32 4k:py-44 bg-[#F4F4F4] bg-[url('/medical/telic/bg.webp')] bg-cover bg-center bg-no-repeat overflow-hidden"
     >
       <div className="custom-container flex flex-col items-center">
         <SectionHeader

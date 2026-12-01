@@ -80,7 +80,7 @@ const Header = () => {
             aria-label="RUDOLF Medical Home"
           >
             <img
-              src="/medical/rudolf-medical/logo.png"
+              src="/medical/rudolf-medical/logo.webp"
               alt="RUDOLF Medical Logo"
               className="h-7 sm:h-8 md:h-9 lg:h-10 2k:h-14 4k:h-20 w-auto object-contain"
             />

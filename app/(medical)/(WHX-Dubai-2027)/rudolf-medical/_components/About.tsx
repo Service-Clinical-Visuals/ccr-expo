@@ -145,7 +145,7 @@ const About = () => {
           <div className="w-full min-[1301px]:w-[48%]" data-aos="fade-left">
             <div className="relative w-full aspect-[4/3] min-[1301px]:aspect-[820/711] rounded-[12px] 2k:rounded-[18px] overflow-hidden border border-[#2A382E] shadow-2xl group">
               <img
-                src="/medical/rudolf-medical/about.png"
+                src="/medical/rudolf-medical/about.webp"
                 alt="RUDOLF Medical Headquarters in Germany"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />

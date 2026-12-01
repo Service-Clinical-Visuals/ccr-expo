@@ -30,7 +30,7 @@ const divisions = [
     title: "Medical Division",
     description:
       "A wide range of single-use products for surgery, cardiology, nursing and patient well-being.",
-    image: "/medical/telic/d1.png",
+    image: "/medical/telic/d1.webp",
     icon: HealthCrossIcon,
     href: "#product-overview",
   },
@@ -38,7 +38,7 @@ const divisions = [
     title: "Beauty & Wellness",
     description:
       "We use our technology to deliver high-quality professional aesthetic treatments and services.",
-    image: "/medical/telic/d2.png",
+    image: "/medical/telic/d2.webp",
     icon: MdSpa,
     href: "#latest-updates",
   },
@@ -46,7 +46,7 @@ const divisions = [
     title: "Pharmacy",
     description:
       "We provide effective, high-quality products that meet patients' needs and support pharmacy professionals.",
-    image: "/medical/telic/d3.png",
+    image: "/medical/telic/d3.webp",
     icon: FaMortarPestle,
     href: "#quality",
   },
@@ -54,7 +54,7 @@ const divisions = [
     title: "Physiotherapy & Sport",
     description:
       "Our OXD solutions support effective physical therapy and products for demanding athletes.",
-    image: "/medical/telic/d4.png",
+    image: "/medical/telic/d4.webp",
     icon: FaPersonRunning,
     href: "#latest-updates",
   },

@@ -10,21 +10,21 @@ const articles = [
     title: "Professional Massage Oils: How to Choose | Telic",
     description:
       "Discover how to choose professional massage oils based on skin type, technique, and treatment needs.",
-    image: "/medical/telic/l1.png",
+    image: "/medical/telic/l1.webp",
     href: "#latest-updates",
   },
   {
     title: "Professional Moisturizing Creams",
     description:
       "Choosing the right moisturizers for professional treatments has a direct impact on treat...",
-    image: "/medical/telic/l2.png",
+    image: "/medical/telic/l2.webp",
     href: "#latest-updates",
   },
   {
     title: "Heat Cream for Physiotherapy",
     description:
       "In physiotherapy, heat cream is one of the most commonly used products for preparing mus...",
-    image: "/medical/telic/l3.png",
+    image: "/medical/telic/l3.webp",
     href: "#latest-updates",
   },
 ];
