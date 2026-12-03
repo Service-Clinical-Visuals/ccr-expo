@@ -8,7 +8,11 @@
   }
 }
 
-@import "tailwindcss";
+/* Scan only this site + shared app folders (keeps build memory low) */
+@import "tailwindcss" source(".");
+@source "../../../_components";
+@source "../../../_context";
+@source "../../../_hooks";
 
 @theme {
   --color-primary: #1980AA;
