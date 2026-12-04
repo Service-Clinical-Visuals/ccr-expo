@@ -33,7 +33,7 @@ export default function RootLayout({
       </head>
       <body>
         <AOSProvider>
-          {children}
+          <div className="w-full overflow-x-clip">{children}</div>
         </AOSProvider>
       </body>
     </html>

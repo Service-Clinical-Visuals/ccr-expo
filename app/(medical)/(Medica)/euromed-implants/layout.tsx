@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { DM_Sans, Open_Sans } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 
 const dmSans = DM_Sans({
@@ -29,7 +28,6 @@ export default function MeyleLayout({
 }>) {
   return (
     <div className={`${dmSans.variable} ${openSans.variable} font-primary min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}>
-      <SmoothAOS />
       <VideoProvider >
         {children}
       </VideoProvider>

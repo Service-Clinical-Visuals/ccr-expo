@@ -9,14 +9,12 @@ import Products from "./_components/Products";
 import Smart from "./_components/Smart";
 import Support from "./_components/Support";
 import Solution from "./_components/Solution";
-import SmoothAOS from "./_components/SmoothAOS";
 import News from "./_components/News";
 import Footer from "./_components/Footer";
 
 export default function HermannPage() {
   return (
     <div className="min-h-screen bg-[var(--color-background)] text-[var(--color-secondary)] overflow-x-hidden">
-      <SmoothAOS />
 
       <Header />
 

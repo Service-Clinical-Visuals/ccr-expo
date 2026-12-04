@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -34,7 +33,6 @@ export default function AxcentLayout({
     <div
       className={`axcent-fonts ${bricolage.variable} ${dmSans.variable} min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="axcent">{children}</VideoProvider>
     </div>
   );

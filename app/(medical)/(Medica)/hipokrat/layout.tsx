@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, Inter, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -40,7 +39,6 @@ export default function HipokratLayout({
     <div
       className={`${plusJakartaSans.variable} ${inter.variable} ${dmSans.variable} ${inter.className} hipokrat-root font-secondary min-h-screen bg-white text-[var(--color-foreground)] antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="hipokrat">{children}</VideoProvider>
     </div>
   );

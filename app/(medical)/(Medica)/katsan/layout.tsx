@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Outfit } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -26,7 +25,6 @@ export default function KatsanLayout({
     <div
       className={`${outfit.variable} ${outfit.className} katsan-root min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="katsan">{children}</VideoProvider>
     </div>
   );

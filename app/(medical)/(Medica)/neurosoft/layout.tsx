@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Baloo_Thambi_2, Outfit } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const baloo = Baloo_Thambi_2({
   subsets: ["latin"],
@@ -34,7 +33,6 @@ export default function NeurosoftLayout({
       className={`${baloo.variable} ${outfit.variable} min-h-screen bg-white text-[#2A2A2A] antialiased overflow-x-hidden relative w-full`}
       style={{ fontFamily: "var(--font-baloo), 'Baloo Thambi 2', sans-serif" }}
     >
-      <SmoothAOS />
       <VideoProvider website="neurosoft">{children}</VideoProvider>
     </div>
   );

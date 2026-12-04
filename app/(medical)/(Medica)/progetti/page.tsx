@@ -2,7 +2,6 @@
 
 import React from "react";
 import Header from "./_components/Header";
-import SmoothAOS from "./_components/SmoothAOS";
 import AboutUs from "./_components/AboutUs";
 import ProductsSlider from "./_components/ProductsSlider";
 import Deg360 from "./_components/360deg";

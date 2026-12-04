@@ -1,5 +1,4 @@
 import React from "react";
-import AosInit from "./_components/AosInit";
 import Header from "./_components/Header";
 import Banner from "./_components/Banner";
 import InnovationAndTradition from "./_components/InnovationAndTradition";
@@ -15,7 +14,6 @@ import Footer from "./_components/Footer";
 export default function SeragWiessnerPage() {
   return (
     <main className="min-h-screen bg-white overflow-x-hidden overflow-y-hidden">
-      <AosInit />
       <Header />
       <Banner />
       <InnovationAndTradition />

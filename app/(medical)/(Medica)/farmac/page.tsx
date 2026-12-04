@@ -1,5 +1,4 @@
 import React from "react";
-import AosInit from "./_components/AosInit";
 import Header from "./_components/Header";
 import Banner from "./_components/Banner";
 import WhoWeAre from "./_components/WhoWeAre";
@@ -14,7 +13,6 @@ import Footer from "./_components/Footer";
 export default function FarmacPage() {
   return (
     <main className="min-h-screen bg-white">
-      <AosInit />
       <Header />
       <Banner />
       <WhoWeAre />

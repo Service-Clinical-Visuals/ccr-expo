@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Raleway, Inter } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const raleway = Raleway({
   subsets: ["latin"],
@@ -31,7 +30,6 @@ export default function STRLayout({
     <div
       className={`${raleway.variable} ${inter.variable} min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="str">{children}</VideoProvider>
     </div>
   );

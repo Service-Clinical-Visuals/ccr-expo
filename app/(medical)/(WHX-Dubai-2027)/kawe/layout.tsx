@@ -7,13 +7,12 @@
  *    - Injects scoped `globals.css` containing breakpoint REM scales and `.custom-container` rules.
  *    - Wraps children in `<VideoProvider website="kawe">` for dynamic media lookup.
  * 3. Smooth Scrolling:
- *    - Mounts `<SmoothAOS />` to manage Lenis smooth scrolling and AOS animation triggers.
+ *    - Mounts `` to manage Lenis smooth scrolling and AOS animation triggers.
  */
 import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -44,7 +43,6 @@ export default function KaWeLayout({
     <div
       className={`${plusJakartaSans.variable} ${dmSans.variable} kawe-fonts min-h-screen bg-white text-[#111111] antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="kawe">{children}</VideoProvider>
     </div>
   );

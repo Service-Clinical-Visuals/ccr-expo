@@ -8,13 +8,12 @@
  *    - Injects scoped `globals.css` with fluid breakpoint REM scales and `.custom-container`.
  *    - Wraps children in `<VideoProvider website="somno">` for dynamic media lookup.
  * 3. Smooth Scrolling:
- *    - Mounts `<SmoothAOS />` to manage Lenis smooth scrolling and AOS animation triggers.
+ *    - Mounts `` to manage Lenis smooth scrolling and AOS animation triggers.
  */
 import type { Metadata } from "next";
 import { League_Spartan, Squada_One } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const squadaOne = Squada_One({
   weight: "400",
@@ -54,7 +53,6 @@ export default function SomnoLayout({
         />
       </head>
       <div className={`${squadaOne.variable} ${leagueSpartan.variable} somno-fonts min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}>
-        <SmoothAOS />
         <VideoProvider website="somno">
           {children}
         </VideoProvider>

@@ -11,12 +11,10 @@ import LatestInnovations from "./_components/LatestInnovations";
 import Specifications from "./_components/Specifications";
 import Insights from "./_components/Insights";
 import Footer from "./_components/Footer";
-import SmoothAOS from "./_components/SmoothAOS";
 
 export default function AspenPage() {
   return (
     <div className="min-h-screen bg-[var(--color-background)] text-[var(--color-secondary)] overflow-x-hidden">
-      <SmoothAOS />
 
       <Header />
 

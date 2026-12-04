@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 export const metadata: Metadata = {
   title: "Troge Medical | Reliable Medical Devices & Pharmaceuticals",
@@ -35,7 +34,6 @@ export default function TrogeLayout({
           fontFamily: "var(--font-baloo), 'Baloo Thambi 2', sans-serif",
         }}
       >
-        <SmoothAOS />
         <VideoProvider website="troge-medical">{children}</VideoProvider>
       </div>
     </>

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Exo_2, DM_Sans, Outfit } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const exo2 = Exo_2({
   subsets: ["latin"],
@@ -54,7 +53,6 @@ export default function EretnaLayout({
           } as React.CSSProperties
         }
       >
-        <SmoothAOS />
         <VideoProvider website="eretna">{children}</VideoProvider>
       </div>
     </>

@@ -11,13 +11,12 @@
  *    - Injects scoped `globals.css` with fluid breakpoint REM scales and `.custom-container`.
  *    - Wraps children in `<VideoProvider website="pajunk">` for dynamic media lookup.
  * 3. Smooth Scrolling:
- *    - Mounts `<SmoothAOS />` to manage Lenis smooth scrolling and AOS animation triggers.
+ *    - Mounts `` to manage Lenis smooth scrolling and AOS animation triggers.
  */
 import type { Metadata } from "next";
 import { Bricolage_Grotesque, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const bricolageGrotesque = Bricolage_Grotesque({
   subsets: ["latin"],
@@ -47,7 +46,6 @@ export default function PajunkLayout({
     <div
       className={`${bricolageGrotesque.variable} ${dmSans.variable} font-secondary pajunk-fonts min-h-screen bg-white text-[#111111] antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="pajunk">
         {children}
       </VideoProvider>

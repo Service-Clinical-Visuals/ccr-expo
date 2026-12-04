@@ -15,14 +15,12 @@ import Products from "./_components/Products";
 import Precision from "./_components/Precision";
 import Sustainability from "./_components/Sustainability";
 import Values from "./_components/Values";
-import SmoothAOS from "./_components/SmoothAOS";
 import Footer from "./_components/Footer";
 
 
 export default function ETEnginePage() {
   return (
     <div className="min-h-screen bg-[var(--color-background)] text-[var(--color-foreground)] overflow-x-hidden">
-      <SmoothAOS />
 
       <Header />
 

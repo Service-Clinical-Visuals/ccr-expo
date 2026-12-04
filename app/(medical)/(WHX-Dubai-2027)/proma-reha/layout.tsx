@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 export const metadata: Metadata = {
   title: "PROMA REHA - Medical & Nursing Beds",
@@ -22,7 +21,6 @@ export default function PromaRehaLayout({
         ["--font-dm-sans" as any]: "'DM Sans', sans-serif",
       }}
     >
-      <SmoothAOS />
       <VideoProvider>{children}</VideoProvider>
     </div>
   );

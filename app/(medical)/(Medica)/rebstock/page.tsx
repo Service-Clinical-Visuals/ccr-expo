@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import SmoothAOS from "./_components/SmoothAOS";
 import Header from "./_components/Header";
 import Hero from "./_components/Hero";
 import AboutUs from "./_components/AboutUs";
@@ -16,7 +15,6 @@ import Footer from "./_components/Footer";
 export default function RebstockPage() {
   return (
     <div className="min-h-screen font-secondary bg-[var(--color-background)] text-[var(--color-foreground)] overflow-x-hidden">
-      <SmoothAOS />
 
       {/* 1. Header / Logo */}
       <Header />

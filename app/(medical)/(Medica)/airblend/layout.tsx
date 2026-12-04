@@ -7,13 +7,12 @@
  * 2. Scoped Video Context:
  *    - Wraps children in `<VideoProvider website="airblend">`.
  * 3. Smooth Scrolling:
- *    - Mounts `<SmoothAOS />` to synchronize Lenis and AOS animation triggers.
+ *    - Mounts `` to synchronize Lenis and AOS animation triggers.
  */
 import type { Metadata } from "next";
 import { Outfit } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -34,7 +33,6 @@ export default function AirblendLayout({
 }>) {
   return (
     <div className={`${outfit.variable} ${outfit.className} airblend-fonts min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}>
-      <SmoothAOS />
       <VideoProvider website="airblend">
         {children}
       </VideoProvider>

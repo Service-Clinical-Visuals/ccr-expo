@@ -1,7 +1,6 @@
 "use client";
 
 import React from "react";
-import SmoothAOS from "./_components/SmoothAOS";
 import Header from "./_components/Header";
 import Hero from "./_components/Hero";
 import Overview from "./_components/Overview";
@@ -16,7 +15,6 @@ import Footer from "./_components/Footer";
 export default function TurPage() {
   return (
     <div className="min-h-screen bg-[var(--color-background)] text-[var(--color-dark)] overflow-x-hidden">
-      <SmoothAOS />
 
       <Header />
 

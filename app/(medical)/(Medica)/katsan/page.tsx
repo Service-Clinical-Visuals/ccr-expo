@@ -11,12 +11,10 @@ import QualityManagement from "./_components/QualityManagement";
 import TerameshVideo2 from "./_components/TerameshVideo2";
 import Blogs from "./_components/Blogs";
 import Footer from "./_components/Footer";
-import SmoothAOS from "./_components/SmoothAOS";
 
 export default function KatsanPage() {
   return (
     <div className="min-h-screen bg-[var(--color-background)] text-[var(--color-foreground)] overflow-x-hidden">
-      <SmoothAOS />
 
       <Header />
 

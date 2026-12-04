@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Palanquin, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const palanquin = Palanquin({
   subsets: ["latin"],
@@ -36,7 +35,6 @@ export default function AlsaLayout({
         fontFamily: 'var(--font-dm-sans), "DM Sans", sans-serif',
       }}
     >
-      <SmoothAOS />
       <VideoProvider>{children}</VideoProvider>
     </div>
   );

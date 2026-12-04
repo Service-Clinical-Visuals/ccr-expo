@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { DM_Sans, Open_Sans } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 
 export const metadata: Metadata = {
@@ -17,7 +16,6 @@ export default function RevanceLayout({
 }>) {
   return (
     <div className={`min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}>
-      <SmoothAOS />
       <VideoProvider >
         {children}
       </VideoProvider>

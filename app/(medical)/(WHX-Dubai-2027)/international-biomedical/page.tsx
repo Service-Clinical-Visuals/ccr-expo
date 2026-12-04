@@ -10,12 +10,10 @@ import InnovativeSolutions from "./_components/InnovativeSolutions";
 import RespiratoryCare from "./_components/RespiratoryCare";
 import InnovatingCare from "./_components/InnovatingCare";
 import Footer from "./_components/Footer";
-import SmoothAOS from "./_components/SmoothAOS";
 
 export default function InternationalBiomedicalPage() {
   return (
     <div className="min-h-screen bg-white overflow-x-hidden">
-      <SmoothAOS />
       <Header />
 
       <main className="relative flex flex-col">

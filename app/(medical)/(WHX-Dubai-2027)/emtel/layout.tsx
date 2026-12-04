@@ -8,13 +8,12 @@
  *    - Injects scoped `globals.css` containing breakpoint REM scales and container definitions.
  *    - Wraps children in `<VideoProvider website="emtel">` for dynamic media lookup.
  * 3. Smooth Scrolling:
- *    - Mounts `<SmoothAOS />` to manage Lenis smooth scrolling and AOS animation triggers.
+ *    - Mounts `` to manage Lenis smooth scrolling and AOS animation triggers.
  */
 import type { Metadata } from "next";
 import { DM_Sans, Exo_2 } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const exo2 = Exo_2({
   subsets: ["latin"],
@@ -42,7 +41,6 @@ export default function EmtelLayout({
 }>) {
   return (
     <div className={`${exo2.variable} ${dmSans.variable} emtel-fonts min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}>
-      <SmoothAOS />
       <VideoProvider website="emtel">
         {children}
       </VideoProvider>

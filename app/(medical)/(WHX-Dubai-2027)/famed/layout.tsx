@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Exo_2, Outfit, Overpass } from "next/font/google";
 import "./global.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 // Headings, nav links and links
 const exo2 = Exo_2({
@@ -43,7 +42,6 @@ export default function FamedLayout({
     <div
       className={`${exo2.variable} ${outfit.variable} ${overpass.variable} famed-fonts min-h-screen bg-white text-[var(--foreground)] antialiased overflow-x-clip relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="famed">{children}</VideoProvider>
     </div>
   );

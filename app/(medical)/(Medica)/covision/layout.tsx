@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { DM_Sans, Inter } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -33,7 +32,6 @@ export default function CovisionLayout({
     <div
       className={`${dmSans.variable} ${inter.variable} ${inter.className} covision-root min-h-screen bg-white text-[#333333] antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="covision">{children}</VideoProvider>
     </div>
   );

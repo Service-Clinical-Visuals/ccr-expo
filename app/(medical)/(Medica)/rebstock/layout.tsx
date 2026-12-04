@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Exo_2, Outfit } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const exo2 = Exo_2({
   subsets: ["latin"],
@@ -33,7 +32,6 @@ export default function RebstockLayout({
     <div
       className={`${exo2.variable} ${outfit.variable} rebstock-root font-secondary min-h-screen bg-white text-[var(--color-foreground)] antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="rebstock">{children}</VideoProvider>
     </div>
   );

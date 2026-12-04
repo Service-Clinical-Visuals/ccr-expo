@@ -12,7 +12,6 @@
 "use client";
 
 import React from "react";
-import SmoothAOS from "./_components/SmoothAOS";
 import Header from "./_components/Header";
 import Hero from "./_components/Hero";
 import About from "./_components/About";
@@ -28,7 +27,6 @@ import Footer from "./_components/Footer";
 export default function OrthogetPage() {
   return (
     <div className="min-h-screen bg-[var(--color-background)] text-[var(--color-secondary)] overflow-x-hidden">
-      <SmoothAOS />
 
       {/* 1. Header Navigation */}
       <Header />

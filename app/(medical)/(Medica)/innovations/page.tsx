@@ -2,7 +2,6 @@
 
 import React from "react";
 import Header from "./_components/Header";
-import SmoothAOS from "./_components/SmoothAOS";
 import AboutUs from "./_components/AboutUs";
 import Diagnostic from "./_components/Diagnostic";
 import Platform from "./_components/Platform";
@@ -17,7 +16,6 @@ import Products from "./_components/Products";
 export default function AdamoPage() {
   return (
     <div className="min-h-screen bg-[var(--color-background)] text-[var(--color-secondary)] overflow-x-hidden">
-      <SmoothAOS />
 
       <Header />
 

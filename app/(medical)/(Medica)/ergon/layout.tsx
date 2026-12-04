@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Outfit } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const outfit = Outfit({
   subsets: ["latin"],
@@ -27,7 +26,6 @@ export default function ErgonLayout({
       className={`${outfit.variable} ${outfit.className} ergon-root min-h-screen bg-white text-[#2A2A2A] antialiased overflow-x-hidden relative w-full`}
       style={{ fontFamily: "var(--font-outfit), 'Outfit', sans-serif" }}
     >
-      <SmoothAOS />
       <VideoProvider website="ergon">{children}</VideoProvider>
     </div>
   );

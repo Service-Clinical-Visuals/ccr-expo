@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 export const metadata: Metadata = {
   title: "YŪSHŪ Healthcare - Innovative Medical Devices",
@@ -26,7 +25,6 @@ export default function YushuLayout({
         className={`font-secondary min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}
         style={{ fontFamily: "'Outfit', var(--font-secondary), sans-serif" }}
       >
-        <SmoothAOS />
         <VideoProvider website="yushu">
           {children}
         </VideoProvider>

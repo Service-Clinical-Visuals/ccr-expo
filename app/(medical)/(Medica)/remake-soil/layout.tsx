@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Orbitron, Baloo_Thambi_2 } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const orbitron = Orbitron({
   subsets: ["latin"],
@@ -33,7 +32,6 @@ export default function RemakeSoilLayout({
     <div
       className={`${orbitron.variable} ${baloo.variable} ${orbitron.className} ${baloo.className} remake-soil-root min-h-screen bg-[#1C1C1C] text-white antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider>{children}</VideoProvider>
     </div>
   );

@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Baloo_Thambi_2, Outfit, Orbitron } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import AOSInit from "./_components/AOSInit";
 
 const baloo = Baloo_Thambi_2({
   subsets: ["latin"],
@@ -43,7 +42,6 @@ export default function GeotekLayout({
     <div
       className={`geotek-root ${baloo.variable} ${outfit.variable} ${orbitron.variable} min-h-screen bg-black antialiased overflow-x-hidden relative w-full`}
     >
-      <AOSInit />
       <VideoProvider website="geotek">
         {children}
       </VideoProvider>

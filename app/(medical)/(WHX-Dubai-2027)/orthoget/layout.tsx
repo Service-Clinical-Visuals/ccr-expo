@@ -8,12 +8,11 @@
  *    - Injects scoped `globals.css` containing breakpoint REM scales and container definitions.
  *    - Wraps children in `<VideoProvider website="orthoget">` for dynamic media lookup.
  * 3. Smooth Scrolling:
- *    - Mounts `<SmoothAOS />` to manage Lenis smooth scrolling and AOS animation triggers.
+ *    - Mounts `` to manage Lenis smooth scrolling and AOS animation triggers.
  */
 import type { Metadata } from "next";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 export const metadata: Metadata = {
   title: "OrthoGet - Advancing Orthopedic Technology",
@@ -27,7 +26,6 @@ export default function OrthogetLayout({
 }>) {
   return (
     <div className="orthoget-fonts min-h-screen bg-white antialiased overflow-x-hidden relative w-full">
-      <SmoothAOS />
       <VideoProvider website="orthoget">
         {children}
       </VideoProvider>

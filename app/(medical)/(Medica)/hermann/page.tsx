@@ -9,14 +9,12 @@ import Products from "./_components/Products";
 import EndoscopicEquipment from "./_components/EndoscopicEquipment";
 import Services from "./_components/Services";
 import EndoscopicSolutions from "./_components/EndoscopicSolutions";
-import SmoothAOS from "./_components/SmoothAOS";
 import OurQuality from "./_components/OurQuality";
 import Footer from "./_components/Footer";
 
 export default function HermannPage() {
   return (
     <div className="min-h-screen bg-[var(--color-background)] text-[var(--color-secondary)] overflow-x-hidden">
-      <SmoothAOS />
 
       <Header />
 

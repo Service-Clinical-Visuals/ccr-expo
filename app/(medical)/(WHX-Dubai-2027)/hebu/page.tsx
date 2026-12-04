@@ -1,5 +1,4 @@
 import React from "react";
-import AosInit from "./_components/AosInit";
 import Header from "./_components/Header";
 import Banner from "./_components/Banner";
 import AboutSection from "./_components/AboutSection";
@@ -15,7 +14,6 @@ import Footer from "./_components/Footer";
 export default function HebuPage() {
   return (
     <main className="relative bg-white overflow-x-clip">
-      <AosInit />
       <Header />
       <Banner />
       <AboutSection />

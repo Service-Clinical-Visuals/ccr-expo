@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 export const metadata: Metadata = {
   title: "Abintrax srl",
@@ -23,7 +22,6 @@ export default function AbintraxLayout({
         ["--font-sora" as any]: "'Sora', sans-serif",
       }}
     >
-      <SmoothAOS />
       <VideoProvider>{children}</VideoProvider>
     </div>
   );

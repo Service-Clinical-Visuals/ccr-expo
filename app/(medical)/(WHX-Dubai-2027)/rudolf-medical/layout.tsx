@@ -15,7 +15,6 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const spaceGrotesk = Space_Grotesk({
   subsets: ["latin"],
@@ -67,7 +66,6 @@ export default function RudolfMedicalLayout({
     <div
       className={`${spaceGrotesk.variable} ${dmSans.variable} ${inter.variable} ${plusJakartaSans.variable} ${jetbrainsMono.variable} rudolf-fonts min-h-screen bg-[var(--color-background)] text-[var(--color-foreground)] antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="rudolf-medical">{children}</VideoProvider>
     </div>
   );

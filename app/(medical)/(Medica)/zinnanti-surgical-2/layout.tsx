@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Manrope } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const manrope = Manrope({
   subsets: ["latin"],
@@ -27,7 +26,6 @@ export default function ZinnantiSurgicalLayout({
       className={`${manrope.variable} min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}
       style={{ fontFamily: "var(--font-manrope), 'Manrope', sans-serif" }}
     >
-      <SmoothAOS />
       <VideoProvider website="zinnanti-surgical-2">{children}</VideoProvider>
     </div>
   );

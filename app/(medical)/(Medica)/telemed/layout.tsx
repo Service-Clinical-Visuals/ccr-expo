@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Exo_2, Outfit, Anta } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const exo2 = Exo_2({
   subsets: ["latin"],
@@ -40,7 +39,6 @@ export default function TelemedLayout({
     <div
       className={`${exo2.variable} ${outfit.variable} ${anta.variable} min-h-screen bg-white text-[#2A2A2A] antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="telemed">{children}</VideoProvider>
     </div>
   );

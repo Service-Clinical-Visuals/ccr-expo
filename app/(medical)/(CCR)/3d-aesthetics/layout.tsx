@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Inter, Poppins } from "next/font/google";
 import "./globals.css";
-import AosInit from "./_components/AosInit";
 import { VideoProvider } from "@/app/_context/VideoContext";
 
 const fontHeading = Poppins({
@@ -28,7 +27,6 @@ export default function EurolLayout({
 }>) {
   return (
     <div className={`${fontHeading.variable} ${fontBody.variable} antialiased bg-white`}>
-      <AosInit />
       <VideoProvider >
         <div className=" overflow-x-hidden relative w-full min-h-screen">
           {children}

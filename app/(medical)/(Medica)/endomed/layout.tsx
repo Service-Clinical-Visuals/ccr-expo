@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Newsreader, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const newsreader = Newsreader({
   subsets: ["latin"],
@@ -33,7 +32,6 @@ export default function EndomedLayout({
     <div
       className={`${newsreader.variable} ${dmSans.variable} endomed-fonts min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="endomed">{children}</VideoProvider>
     </div>
   );

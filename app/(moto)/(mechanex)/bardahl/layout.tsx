@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Anton, Oswald } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const anton = Anton({
   subsets: ["latin"],
@@ -36,7 +35,6 @@ export default function BardahlLayout({
         fontFamily: "var(--font-oswald), 'Oswald', sans-serif",
       }}
     >
-      <SmoothAOS />
       <VideoProvider>
         {children}
       </VideoProvider>

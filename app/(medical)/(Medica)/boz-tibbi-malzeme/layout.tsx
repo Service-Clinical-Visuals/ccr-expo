@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Exo_2, Outfit, Overpass } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const exo2 = Exo_2({
   subsets: ["latin"],
@@ -37,7 +36,6 @@ export default function BozTibbiMalzemeLayout({
 }>) {
   return (
     <div className={`${exo2.variable} ${outfit.variable} ${overpass.variable} font-outfit min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}>
-      <SmoothAOS />
       <VideoProvider>
         {children}
       </VideoProvider>

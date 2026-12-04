@@ -11,12 +11,10 @@ import Banners from "./_components/Banners";
 import PerformanceTrust from "./_components/PerformanceTrust";
 import News from "./_components/News";
 import Footer from "./_components/Footer";
-import SmoothAOS from "./_components/SmoothAOS";
 
 export default function BardahlPage() {
   return (
     <div className="min-h-screen bg-[var(--color-background)] text-[var(--color-foreground)] overflow-x-hidden selection:bg-[#F8EA17] selection:text-black">
-      <SmoothAOS />
 
       <Header />
 

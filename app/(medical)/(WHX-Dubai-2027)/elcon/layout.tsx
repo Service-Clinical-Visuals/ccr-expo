@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { DM_Sans, Inter } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const dmSans = DM_Sans({
   subsets: ["latin"],
@@ -33,7 +32,6 @@ export default function ElconLayout({
     <div
       className={`${dmSans.variable} ${inter.variable} elcon-fonts min-h-screen bg-white antialiased overflow-x-hidden relative w-full`}
     >
-      <SmoothAOS />
       <VideoProvider website="elcon">
         {children}
       </VideoProvider>

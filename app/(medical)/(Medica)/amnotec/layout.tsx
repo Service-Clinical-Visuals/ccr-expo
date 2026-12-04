@@ -2,7 +2,6 @@ import type { Metadata } from "next";
 import { Plus_Jakarta_Sans, DM_Sans } from "next/font/google";
 import "./globals.css";
 import { VideoProvider } from "@/app/_context/VideoContext";
-import SmoothAOS from "./_components/SmoothAOS";
 
 const jakarta = Plus_Jakarta_Sans({
   subsets: ["latin"],
@@ -35,7 +34,6 @@ export default function AmnotecLayout({
         fontFamily: 'var(--font-dmsans), "DM Sans", sans-serif',
       }}
     >
-      <SmoothAOS />
       <VideoProvider website="amnotec">
         {children}
       </VideoProvider>
