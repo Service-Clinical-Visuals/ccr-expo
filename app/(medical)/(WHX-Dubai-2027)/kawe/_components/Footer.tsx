@@ -46,7 +46,7 @@ const Footer = () => {
             <div className="flex flex-col justify-center gap-4 sm:gap-5 sm:max-[767px]:col-span-2 md:max-[1035px]:col-span-3 min-[1036px]:col-span-1">
               <Link href="#home" className="inline-block w-fit overflow-visible" aria-label="KaWe Home">
                 <img
-                  src="/medical/kawe/logo.png"
+                  src="/medical/kawe/logo.webp"
                   alt="KaWe Logo"
                   className="h-14 sm:h-16 min-[1036px]:h-[83px] min-[2500px]:h-[115px] min-[3800px]:h-[150px] w-auto object-contain transform scale-125 sm:scale-135 min-[2000px]:scale-140 min-[2500px]:scale-150 min-[3800px]:scale-165 origin-left transition-transform"
                 />

@@ -71,7 +71,7 @@ const About = () => {
           >
             <div className="w-full aspect-[820/547] rounded-[5px] min-[2500px]:rounded-[8px] overflow-hidden shadow-sm">
               <img
-                src="/medical/kawe/about.jpg"
+                src="/medical/kawe/about.webp"
                 alt="KaWe Kirchner & Wilhelm historic and modern manufacturing facility"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out hover:scale-105"
               />

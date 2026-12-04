@@ -14,28 +14,28 @@ const commitments = [
     title: "Our R+D",
     description:
       "HERSILL's R&D Department is widely recognized across the industry and academic institutions, driving healthcare innovation and developing advanced products that strengthen its global position in medical technology worldwide.",
-    image: "/medical/hersill-sl/c1.png",
+    image: "/medical/hersill-sl/c1.webp",
     link: "#",
   },
   {
     title: "Our Quality",
     description:
       "HERSILL applies to all its areas of work, a high level of quality and exigency, guaranteed by the main international quality certifications, keeping them always in force. From product conception to after-sales service, including development, manufacturing and marketing.",
-    image: "/medical/hersill-sl/c2.jpg",
+    image: "/medical/hersill-sl/c2.webp",
     link: "#",
   },
   {
     title: "Social Responsibility",
     description:
       "At HERSILL we are strongly committed to the 2030 Sustainable Development Goals. HERSILL promotes sustainability through renewable energy, inclusive employment, and partnerships with UNICEF and Recover Foundation.",
-    image: "/medical/hersill-sl/c3.jpg",
+    image: "/medical/hersill-sl/c3.webp",
     link: "#",
   },
   {
     title: "Our Export",
     description:
       "HERSILL distributes its medical equipment through its network of expert representatives in the sale of medical equipment with presence in more than 100 countries. Market trust reflects our customer focus and flexible cooperation.",
-    image: "/medical/hersill-sl/c4.jpg",
+    image: "/medical/hersill-sl/c4.webp",
     link: "#",
   },
 ];

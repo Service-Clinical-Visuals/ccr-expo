@@ -63,7 +63,7 @@ const About = () => {
           <div className="min-[1301px]:col-span-7" data-aos="fade-right">
             <div className="w-full aspect-[16/10] min-[1301px]:aspect-[963/442] rounded-[20px] min-[2500px]:rounded-[28px] min-[3800px]:rounded-[36px] overflow-hidden border border-white/50 shadow-[0_3px_8px_rgba(0,0,0,0.24)] group cursor-pointer">
               <img
-                src="/medical/hersill-sl/about.png"
+                src="/medical/hersill-sl/about.webp"
                 alt="HERSILL headquarters building"
                 className="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-105"
               />

@@ -16,7 +16,7 @@ const newsItems = [
     date: "Oct 21, 2026",
     excerpt:
       "Beatriz Blanco examines the evolution of hospital engineering, its technological challenges and the value of...",
-    image: "/medical/hersill-sl/n1.png",
+    image: "/medical/hersill-sl/n1.webp",
     link: "#",
   },
   {
@@ -24,7 +24,7 @@ const newsItems = [
     date: "Oct 19, 2026",
     excerpt:
       "San Carlos Clinical Hospital and Hersill are refurbishing their Mental Health Day Centre with immersive rooms...",
-    image: "/medical/hersill-sl/n2.png",
+    image: "/medical/hersill-sl/n2.webp",
     link: "#",
   },
   {
@@ -32,7 +32,7 @@ const newsItems = [
     date: "Oct 14, 2026",
     excerpt:
       "Hersill is taking part in MEDICA 2026, the international medical technology trade fair where the...",
-    image: "/medical/hersill-sl/n3.jpg",
+    image: "/medical/hersill-sl/n3.webp",
     link: "#",
   },
   {
@@ -40,7 +40,7 @@ const newsItems = [
     date: "Oct 2, 2026",
     excerpt:
       "Music therapy for older adults opens up new avenues for compassionate care, connection and wellbeing for people...",
-    image: "/medical/hersill-sl/n4.jpg",
+    image: "/medical/hersill-sl/n4.webp",
     link: "#",
   },
   {
@@ -48,7 +48,7 @@ const newsItems = [
     date: "Sep 14, 2026",
     excerpt:
       "Hersill supports Saniclown in organising improvisation and clowning workshops for psychiatric patients...",
-    image: "/medical/hersill-sl/n5.png",
+    image: "/medical/hersill-sl/n5.webp",
     link: "#",
   },
 ];

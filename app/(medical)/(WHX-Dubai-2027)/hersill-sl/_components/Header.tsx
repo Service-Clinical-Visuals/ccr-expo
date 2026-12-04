@@ -103,7 +103,7 @@ const Header = () => {
             aria-label="HERSILL Home"
           >
             <img
-              src="/medical/hersill-sl/logo.png"
+              src="/medical/hersill-sl/logo.webp"
               alt="HERSILL Logo"
               className="h-8 sm:h-9 md:h-10 min-[1036px]:h-11 min-[2000px]:h-13 min-[2500px]:h-[76px] min-[3800px]:h-[120px] w-auto object-contain transform scale-110 sm:scale-115 min-[2000px]:scale-120 min-[2500px]:scale-125 min-[3800px]:scale-135 origin-left transition-transform"
             />
@@ -144,12 +144,12 @@ const Header = () => {
               <span className="relative z-10 button whitespace-nowrap">Get In Touch</span>
               <span className="relative z-10 inline-flex items-center justify-center shrink-0 group-hover:translate-x-1.5 transition-transform duration-300 ease-out">
                 <img
-                  src="/medical/hersill-sl/ba.png"
+                  src="/medical/hersill-sl/ba.webp"
                   alt="arrow"
                   className="w-[14px] h-[10px] min-[2500px]:w-[22px] min-[2500px]:h-[16px] min-[3800px]:w-[32px] min-[3800px]:h-[24px] object-contain transition-opacity duration-300 opacity-100 group-hover:opacity-0"
                 />
                 <img
-                  src="/medical/hersill-sl/wa.png"
+                  src="/medical/hersill-sl/wa.webp"
                   alt=""
                   aria-hidden="true"
                   className="absolute inset-0 w-[14px] h-[10px] min-[2500px]:w-[22px] min-[2500px]:h-[16px] min-[3800px]:w-[32px] min-[3800px]:h-[24px] object-contain transition-opacity duration-300 opacity-0 group-hover:opacity-100"
@@ -211,12 +211,12 @@ const Header = () => {
                 <span className="relative z-10 button whitespace-nowrap">Get In Touch</span>
                 <span className="relative z-10 inline-flex items-center justify-center shrink-0 group-hover:translate-x-1.5 transition-transform duration-300 ease-out">
                   <img
-                    src="/medical/hersill-sl/ba.png"
+                    src="/medical/hersill-sl/ba.webp"
                     alt="arrow"
                     className="w-[14px] h-[10px] object-contain transition-opacity duration-300 opacity-100 group-hover:opacity-0"
                   />
                   <img
-                    src="/medical/hersill-sl/wa.png"
+                    src="/medical/hersill-sl/wa.webp"
                     alt=""
                     aria-hidden="true"
                     className="absolute inset-0 w-[14px] h-[10px] object-contain transition-opacity duration-300 opacity-0 group-hover:opacity-100"

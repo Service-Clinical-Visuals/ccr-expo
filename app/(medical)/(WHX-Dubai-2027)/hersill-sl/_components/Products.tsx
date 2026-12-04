@@ -11,14 +11,14 @@ import "swiper/css";
 import "swiper/css/pagination";
 
 const products = [
-  { title: "Anaesthesia", image: "/medical/hersill-sl/p1.png", link: "#" },
-  { title: "Ventilation", image: "/medical/hersill-sl/p2.png", link: "#" },
-  { title: "Hospital pipeline equipment", image: "/medical/hersill-sl/p3.png", link: "#" },
-  { title: "Oxygen therapy", image: "/medical/hersill-sl/p4.png", link: "#" },
-  { title: "Medical suction", image: "/medical/hersill-sl/p5.png", link: "#" },
-  { title: "Ambulance equipment", image: "/medical/hersill-sl/p6.png", link: "#" },
-  { title: "Home care", image: "/medical/hersill-sl/p7.png", link: "#" },
-  { title: "Emergency", image: "/medical/hersill-sl/p8.png", link: "#" },
+  { title: "Anaesthesia", image: "/medical/hersill-sl/p1.webp", link: "#" },
+  { title: "Ventilation", image: "/medical/hersill-sl/p2.webp", link: "#" },
+  { title: "Hospital pipeline equipment", image: "/medical/hersill-sl/p3.webp", link: "#" },
+  { title: "Oxygen therapy", image: "/medical/hersill-sl/p4.webp", link: "#" },
+  { title: "Medical suction", image: "/medical/hersill-sl/p5.webp", link: "#" },
+  { title: "Ambulance equipment", image: "/medical/hersill-sl/p6.webp", link: "#" },
+  { title: "Home care", image: "/medical/hersill-sl/p7.webp", link: "#" },
+  { title: "Emergency", image: "/medical/hersill-sl/p8.webp", link: "#" },
 ];
 
 /**

@@ -89,7 +89,7 @@ const Header = () => {
             aria-label="KaWe Home"
           >
             <img
-              src="/medical/kawe/logo.png"
+              src="/medical/kawe/logo.webp"
               alt="KaWe Logo"
               className="h-12 sm:h-14 min-[1036px]:h-[74px] min-[2500px]:h-[105px] min-[3800px]:h-[140px] w-auto object-contain transform scale-110 sm:scale-115 min-[2000px]:scale-120 min-[2500px]:scale-125 min-[3800px]:scale-135 origin-left transition-transform"
             />

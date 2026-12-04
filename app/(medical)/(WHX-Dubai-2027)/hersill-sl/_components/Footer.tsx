@@ -42,7 +42,7 @@ const Footer = () => {
           <div className="flex flex-col gap-4 sm:gap-5 sm:max-[767px]:col-span-2 md:max-[1035px]:col-span-3 min-[1036px]:col-span-1 min-[1036px]:self-center">
             <Link href="#home" className="inline-block overflow-visible" aria-label="HERSILL Home">
               <img
-                src="/medical/hersill-sl/logo.png"
+                src="/medical/hersill-sl/logo.webp"
                 alt="HERSILL Logo"
                 className="h-12 sm:h-14 min-[1920px]:h-16 min-[2500px]:h-[96px] min-[3800px]:h-[140px] w-auto object-contain transform scale-115 sm:scale-125 min-[2000px]:scale-130 min-[2500px]:scale-140 min-[3800px]:scale-150 origin-left transition-transform"
               />

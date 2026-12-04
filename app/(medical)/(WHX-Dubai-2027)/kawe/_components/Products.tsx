@@ -8,22 +8,22 @@ import Button from "./Button";
 const products = [
   {
     title: "Otoscopes",
-    image: "/medical/kawe/p1.png",
+    image: "/medical/kawe/p1.webp",
     href: "#products",
   },
   {
     title: "Diagnostic sets",
-    image: "/medical/kawe/p2.png",
+    image: "/medical/kawe/p2.webp",
     href: "#products",
   },
   {
     title: "Ophthalmoscopes",
-    image: "/medical/kawe/p3.png",
+    image: "/medical/kawe/p3.webp",
     href: "#products",
   },
   {
     title: "Dermatoscopes",
-    image: "/medical/kawe/p4.png",
+    image: "/medical/kawe/p4.webp",
     href: "#products",
   },
 ];

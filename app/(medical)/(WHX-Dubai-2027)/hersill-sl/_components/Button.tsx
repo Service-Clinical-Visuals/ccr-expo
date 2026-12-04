@@ -45,7 +45,7 @@ const Button = ({
 
   const isWhiteVariant = variant === "white" && !arrowType;
   const arrowSrc =
-    arrowType === "ba" ? "/medical/hersill-sl/ba.png" : "/medical/hersill-sl/wa.png";
+    arrowType === "ba" ? "/medical/hersill-sl/ba.webp" : "/medical/hersill-sl/wa.webp";
 
   const content = (
     <div
@@ -64,12 +64,12 @@ const Button = ({
           {isWhiteVariant ? (
             <>
               <img
-                src="/medical/hersill-sl/ba.png"
+                src="/medical/hersill-sl/ba.webp"
                 alt="arrow"
                 className="w-[15px] h-[11px] min-[2500px]:w-[24px] min-[2500px]:h-[18px] min-[3800px]:w-[36px] min-[3800px]:h-[26px] object-contain transition-opacity duration-300 opacity-100 group-hover:opacity-0"
               />
               <img
-                src="/medical/hersill-sl/wa.png"
+                src="/medical/hersill-sl/wa.webp"
                 alt=""
                 aria-hidden="true"
                 className="absolute inset-0 w-[15px] h-[11px] min-[2500px]:w-[24px] min-[2500px]:h-[18px] min-[3800px]:w-[36px] min-[3800px]:h-[26px] object-contain transition-opacity duration-300 opacity-0 group-hover:opacity-100"
