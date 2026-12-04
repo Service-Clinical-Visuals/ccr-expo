@@ -1,0 +1,195 @@
+/**
+ * KaWe Global Styles & Responsive Architecture
+ *
+ * 1. FLUID REM TYPOGRAPHY SYSTEM:
+ *    - Base typography (h1-h4, p, li, span, .eyebrow, .button) uses REM units calculated from root 16px.
+ *    - Scaled across standardized viewport media queries:
+ *      * Small Mobile (<=480px): ~0.7x scale multiplier
+ *      * Mobile Landscape (481px-767px): ~0.8x scale multiplier
+ *      * Tablet (768px-1035px): ~0.9x scale multiplier
+ *      * Laptop (1036px-1279px): ~0.95x scale multiplier
+ *      * Desktop (1280px-2499px): 1.0x standard baseline
+ *      * Ultra-wide (2500px-3799px): ~1.5x scale multiplier
+ *      * 4K (>=3800px): ~2.0x scale multiplier
+ *
+ * 2. PERCENTAGE-BASED RESPONSIVE CONTAINER (`.custom-container`):
+ *    - Width: 100% width with auto horizontal margins (`mx-auto`).
+ *    - Max-width: 90% on small mobile, 92% on mobile landscape, 90% on tablet/laptop/desktop, 85% on ultra-wide, 90% on 4K.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
+/* Scan only this site + shared app folders (keeps build memory low) */
+@import "tailwindcss" source(".");
+@source "../../../_components";
+@source "../../../_context";
+@source "../../../_hooks";
+@import "aos/dist/aos.css";
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #111111;
+  --font-primary: var(--font-jakarta, 'Plus Jakarta Sans'), 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-dm-sans, 'DM Sans'), 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme inline {
+  --color-primary: #009FE3;
+  --color-primary-hover: #0086C0;
+  --color-accent: #0095EB;
+  --color-secondary: #0F172A;
+  --color-secondary-card: #1E293B;
+  --color-surface-light: #F8F9FF;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-primary: var(--font-jakarta, 'Plus Jakarta Sans'), 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-dm-sans, 'DM Sans'), 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-sans: var(--font-dm-sans, 'DM Sans'), 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+}
+
+.kawe-fonts {
+  --font-primary: var(--font-jakarta, 'Plus Jakarta Sans'), 'Plus Jakarta Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-dm-sans, 'DM Sans'), 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-secondary) !important;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-secondary);
+}
+
+.custom-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Base Typography (Desktop: 1280px - 2499px) */
+h1 { font-size: 2.25rem; /* 36px */ font-weight: 700; font-family: var(--font-primary) !important; }
+h2 { font-size: 2rem; /* 32px */ font-weight: 700; font-family: var(--font-primary) !important; }
+h3 { font-size: 1.5rem; /* 24px */ font-weight: 600; font-family: var(--font-primary) !important; }
+h4 { font-size: 1.25rem; /* 20px */ font-weight: 600; font-family: var(--font-primary) !important; }
+p, li { font-size: 1rem; /* 16px */ font-weight: 400; font-family: var(--font-secondary) !important; }
+span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
+.eyebrow { font-size: 1rem; /* 16px */ font-weight: 700; font-family: var(--font-primary) !important; }
+.navbar { font-size: 1rem; /* 16px */ font-weight: 400; font-family: var(--font-secondary) !important; }
+.navbar span { font-size: inherit !important; }
+.footer-heading { font-size: 1.25rem; /* 20px */ font-weight: 700; font-family: var(--font-primary) !important; }
+.footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1rem; /* 16px */ font-weight: 400; font-family: var(--font-secondary) !important; }
+.footer-body span { font-size: inherit !important; }
+.button { font-size: 1rem; /* 16px */ font-weight: 600; font-family: var(--font-primary) !important; }
+
+/* Small Mobile (up to 480px) - ~0.7x */
+@media (max-width: 480px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 1.575rem; /* ~25.2px */ }
+  h2 { font-size: 1.4rem; /* 22.4px */ }
+  h3 { font-size: 1.05rem; /* 16.8px */ }
+  h4 { font-size: 0.875rem; /* 14px */ }
+  p, li { font-size: 0.75rem; /* 12px */ }
+  span { font-size: 0.625rem; /* 10px */ }
+  .eyebrow { font-size: 0.75rem; /* 12px */ }
+  .navbar { font-size: 0.75rem; /* 12px */ }
+  .footer-heading { font-size: 0.875rem; /* 14px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 0.75rem; /* 12px */ }
+  .button { font-size: 0.75rem; /* 12px */ }
+}
+
+/* Mobile Landscape (481px - 767px) - ~0.8x */
+@media (min-width: 481px) and (max-width: 767px) {
+  .custom-container { max-width: 92%; }
+  h1 { font-size: 1.8rem; /* 28.8px */ }
+  h2 { font-size: 1.6rem; /* 25.6px */ }
+  h3 { font-size: 1.2rem; /* 19.2px */ }
+  h4 { font-size: 1rem; /* 16px */ }
+  p, li { font-size: 0.85rem; /* 13.6px */ }
+  span { font-size: 0.7rem; /* 11.2px */ }
+  .eyebrow { font-size: 0.85rem; /* 13.6px */ }
+  .navbar { font-size: 0.85rem; /* 13.6px */ }
+  .footer-heading { font-size: 1rem; /* 16px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 0.85rem; /* 13.6px */ }
+  .button { font-size: 0.85rem; /* 13.6px */ }
+}
+
+/* Tablet (768px - 1035px) - ~0.9x */
+@media (min-width: 768px) and (max-width: 1035px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 2.025rem; /* 32.4px */ }
+  h2 { font-size: 1.8rem; /* 28.8px */ }
+  h3 { font-size: 1.35rem; /* 21.6px */ }
+  h4 { font-size: 1.125rem; /* 18px */ }
+  p, li { font-size: 0.9375rem; /* 15px */ }
+  span { font-size: 0.7875rem; /* 12.6px */ }
+  .eyebrow { font-size: 0.9375rem; /* 15px */ }
+  .navbar { font-size: 0.9375rem; /* 15px */ }
+  .footer-heading { font-size: 1.125rem; /* 18px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 0.9375rem; /* 15px */ }
+  .button { font-size: 0.9375rem; /* 15px */ }
+}
+
+/* Laptop (1036px - 1279px) - ~0.95x */
+@media (min-width: 1036px) and (max-width: 1279px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 2.1375rem; /* 34.2px */ }
+  h2 { font-size: 1.9rem; /* 30.4px */ }
+  h3 { font-size: 1.425rem; /* 22.8px */ }
+  h4 { font-size: 1.1875rem; /* 19px */ }
+  p, li { font-size: 0.95rem; /* 15.2px */ }
+  span { font-size: 0.83rem; /* 13.3px */ }
+  .eyebrow { font-size: 0.95rem; /* 15.2px */ }
+  .navbar { font-size: 0.95rem; /* 15.2px */ }
+  .footer-heading { font-size: 1.1875rem; /* 19px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 0.95rem; /* 15.2px */ }
+  .button { font-size: 0.95rem; /* 15.2px */ }
+}
+
+/* Desktop (1280px - 2499px) */
+@media (min-width: 1280px) and (max-width: 2499px) {
+  .custom-container { max-width: 90%; }
+}
+
+/* Ultra-wide (2500px - 3799px) - ~1.5x */
+@media (min-width: 2500px) and (max-width: 3799px) {
+  .custom-container { max-width: 85%; }
+  h1 { font-size: 3.375rem; /* 54px */ }
+  h2 { font-size: 3rem; /* 48px */ }
+  h3 { font-size: 2.25rem; /* 36px */ }
+  h4 { font-size: 1.875rem; /* 30px */ }
+  p, li { font-size: 1.5rem; /* 24px */ }
+  span { font-size: 1.3125rem; /* 21px */ }
+  .eyebrow { font-size: 1.5rem; /* 24px */ }
+  .navbar { font-size: 1.5rem; /* 24px */ }
+  .footer-heading { font-size: 1.875rem; /* 30px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 1.5rem; /* 24px */ }
+  .button { font-size: 1.5rem; /* 24px */ }
+}
+
+/* 4K (3800px and above) - ~2.0x */
+@media (min-width: 3800px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 4.5rem; /* 72px */ }
+  h2 { font-size: 4rem; /* 64px */ }
+  h3 { font-size: 3rem; /* 48px */ }
+  h4 { font-size: 2.5rem; /* 40px */ }
+  p, li { font-size: 2rem; /* 32px */ }
+  span { font-size: 1.75rem; /* 28px */ }
+  .eyebrow { font-size: 2rem; /* 32px */ }
+  .navbar { font-size: 2rem; /* 32px */ }
+  .footer-heading { font-size: 2.5rem; /* 40px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 2rem; /* 32px */ }
+  .button { font-size: 2rem; /* 32px */ }
+}
