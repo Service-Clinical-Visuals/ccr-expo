@@ -1,0 +1,253 @@
+/* Fonts (Catamaran + DM Sans) are loaded via next/font in layout.tsx, which
+   overrides --font-head / --font-body below. */
+/* Scan only this site + shared app folders (keeps build memory low) */
+@import "tailwindcss" source(".");
+@source "../../../_components";
+@source "../../../_context";
+@source "../../../_hooks";
+@import "aos/dist/aos.css";
+
+/* ==========================================================================
+   GBUK theme
+   Rule: font sizes live ONLY here (as CSS variables per breakpoint).
+   ========================================================================== */
+
+@layer base {
+  :root {
+    --primary: #C2185B;          /* brand magenta: eyebrows, active nav, CTAs */
+    --primary-hover: #A3134C;
+    --primary-soft: #EEEAFB;     /* lavender: stat pill, product circle */
+    --dark: #1C2539;             /* dark sections + footer */
+    --banner: #10104A;
+    --heading: #1F1F1F;
+    --body: #3A3A3A;
+    --border: #8F8F8F;
+    --card-bg: #F6F6F6;
+    --font-head: 'Catamaran', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    /* Font scale (defaults = mobile portrait) */
+    --fs-header-link: 16px;
+    --fs-btn: 15px;
+    --fs-eyebrow: 13px;
+    --fs-banner-title: 22px;
+    --fs-section-title: 23px;
+    --fs-section-text: 15px;
+    --fs-card-title: 17px;
+    --fs-card-text: 15px;
+    --fs-tab: 14px;
+    --fs-stat: 22px;
+    --fs-stat-label: 15px;
+    --fs-footer-title: 18px;
+    --fs-footer-text: 15px;
+  }
+
+  html {
+    overflow-x: clip;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--body);
+    background-color: #ffffff;
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  section[id],
+  footer[id] {
+    scroll-margin-top: 80px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-head);
+  }
+}
+
+.font-head {
+  font-family: var(--font-head) !important;
+}
+
+.font-body {
+  font-family: var(--font-body) !important;
+}
+
+/* ---------- Container ---------- */
+.custom-container {
+  width: calc(100% - 32px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .custom-container {
+    width: 92%;
+  }
+}
+
+@media (min-width: 1280px) {
+  .custom-container {
+    width: 84.4%; /* 1620 / 1920 */
+  }
+}
+
+/* ---------- Typography classes ---------- */
+.header-link { font-size: var(--fs-header-link); line-height: 1.5; }
+.btn-text { font-size: var(--fs-btn); line-height: 1.4; }
+.eyebrow { font-size: var(--fs-eyebrow); line-height: 1.4; }
+.banner-title { font-size: var(--fs-banner-title); line-height: 1.5; }
+.section-title { font-size: var(--fs-section-title); line-height: 1.45; }
+.section-text { font-size: var(--fs-section-text); line-height: 1.75; }
+.card-title { font-size: var(--fs-card-title); line-height: 1.4; }
+.card-text { font-size: var(--fs-card-text); line-height: 1.75; }
+.tab-text { font-size: var(--fs-tab); line-height: 1.4; }
+.stat-value { font-size: var(--fs-stat); line-height: 1.2; }
+.stat-label { font-size: var(--fs-stat-label); line-height: 1.5; }
+.footer-title { font-size: var(--fs-footer-title); line-height: 1.4; }
+.footer-text { font-size: var(--fs-footer-text); line-height: 1.7; }
+
+/* ---------- Breakpoints ---------- */
+
+/* Mobile Landscape */
+@media (min-width: 481px) {
+  :root {
+    --fs-banner-title: 24px;
+    --fs-section-title: 25px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  :root {
+    --fs-header-link: 16px;
+    --fs-btn: 16px;
+    --fs-eyebrow: 14px;
+    --fs-banner-title: 26px;
+    --fs-section-title: 27px;
+    --fs-section-text: 16px;
+    --fs-card-title: 18px;
+    --fs-card-text: 16px;
+    --fs-tab: 15px;
+    --fs-stat: 24px;
+    --fs-stat-label: 16px;
+    --fs-footer-title: 19px;
+    --fs-footer-text: 16px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1280px) {
+  :root {
+    --fs-header-link: 16px;
+    --fs-btn: 16px;
+    --fs-eyebrow: 14px;
+    --fs-banner-title: 26px;
+    --fs-section-title: 27px;
+    --fs-section-text: 16px;
+    --fs-card-title: 18px;
+    --fs-card-text: 16px;
+    --fs-tab: 15px;
+    --fs-stat: 24px;
+    --fs-stat-label: 16px;
+    --fs-footer-title: 19px;
+    --fs-footer-text: 15px;
+  }
+}
+
+/* Full HD (Figma reference 1920) */
+@media (min-width: 1536px) {
+  :root {
+    --fs-header-link: 18px;
+    --fs-btn: 18px;
+    --fs-eyebrow: 16px;
+    --fs-banner-title: 30px;
+    --fs-section-title: 30px;
+    --fs-section-text: 18px;
+    --fs-card-title: 20px;
+    --fs-card-text: 18px;
+    --fs-tab: 17px;
+    --fs-stat: 27px;
+    --fs-stat-label: 18px;
+    --fs-footer-title: 20px;
+    --fs-footer-text: 17px;
+  }
+}
+
+/* Extra Large */
+@media (min-width: 1921px) {
+  :root {
+    --fs-header-link: 21px;
+    --fs-btn: 21px;
+    --fs-eyebrow: 19px;
+    --fs-banner-title: 35px;
+    --fs-section-title: 35px;
+    --fs-section-text: 21px;
+    --fs-card-title: 23px;
+    --fs-card-text: 21px;
+    --fs-tab: 20px;
+    --fs-stat: 32px;
+    --fs-stat-label: 21px;
+    --fs-footer-title: 23px;
+    --fs-footer-text: 20px;
+  }
+}
+
+/* 2K */
+@media (min-width: 2560px) {
+  :root {
+    --fs-header-link: 26px;
+    --fs-btn: 26px;
+    --fs-eyebrow: 23px;
+    --fs-banner-title: 44px;
+    --fs-section-title: 44px;
+    --fs-section-text: 27px;
+    --fs-card-title: 30px;
+    --fs-card-text: 27px;
+    --fs-tab: 25px;
+    --fs-stat: 40px;
+    --fs-stat-label: 27px;
+    --fs-footer-title: 30px;
+    --fs-footer-text: 25px;
+  }
+}
+
+/* 4K */
+@media (min-width: 3801px) {
+  :root {
+    --fs-header-link: 38px;
+    --fs-btn: 38px;
+    --fs-eyebrow: 34px;
+    --fs-banner-title: 64px;
+    --fs-section-title: 64px;
+    --fs-section-text: 40px;
+    --fs-card-title: 44px;
+    --fs-card-text: 40px;
+    --fs-tab: 37px;
+    --fs-stat: 60px;
+    --fs-stat-label: 40px;
+    --fs-footer-title: 44px;
+    --fs-footer-text: 37px;
+  }
+}
+
+/* ---------- Section backgrounds ---------- */
+.gbuk-bg-waves {
+  background-color: #4A5568;
+  background-image: url("/medical/gbuk/bg.webp");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
