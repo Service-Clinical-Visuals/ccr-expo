@@ -11,21 +11,21 @@ const products = [
     title: "Non-invasive home ventilation device",
     description:
       "Non-invasive home ventilation device designed for reliable respiratory support and easy operation.",
-    image: "/medical/JFR-Medical/p1.png",
+    image: "/medical/JFR-Medical/p1.webp",
     link: "#ventilation-tech",
   },
   {
     title: "Sleep therapy device",
     description:
       "Android-based ventilation and sleep therapy device with intelligent monitoring and advanced connectivity.",
-    image: "/medical/JFR-Medical/p2.png",
+    image: "/medical/JFR-Medical/p2.webp",
     link: "#connected-care",
   },
   {
     title: "Accessories",
     description:
       "Complementary accessories designed to support device functionality and patient comfort.",
-    image: "/medical/JFR-Medical/p3.png",
+    image: "/medical/JFR-Medical/p3.webp",
     link: "#downloads",
   },
 ];

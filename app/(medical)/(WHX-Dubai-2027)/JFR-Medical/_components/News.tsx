@@ -12,7 +12,7 @@ const newsItems = [
     title: "JFR Medical at Leading Respiratory Trade Fairs",
     description:
       "Presenting our non-invasive ventilation portfolio and connected JETNOVA V Series to international healthcare partners.",
-    image: "/medical/JFR-Medical/l1.png",
+    image: "/medical/JFR-Medical/l1.webp",
     link: "#news",
   },
   {
@@ -20,7 +20,7 @@ const newsItems = [
     title: "Advancing Connected Non-Invasive Ventilation",
     description:
       "How the Android-based 8-inch interface and built-in FiO₂ monitoring streamline clinical respiratory workflows.",
-    image: "/medical/JFR-Medical/l2.png",
+    image: "/medical/JFR-Medical/l2.webp",
     link: "#news",
   },
   {
@@ -28,7 +28,7 @@ const newsItems = [
     title: "EN ISO 13485 & MDR Readiness in Heikendorf",
     description:
       "Our ongoing commitment to European Medical Device Regulation compliance and German manufacturing precision.",
-    image: "/medical/JFR-Medical/l3.png",
+    image: "/medical/JFR-Medical/l3.webp",
     link: "#news",
   },
 ];

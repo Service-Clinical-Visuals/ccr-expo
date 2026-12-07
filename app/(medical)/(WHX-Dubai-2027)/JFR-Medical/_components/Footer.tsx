@@ -145,7 +145,7 @@ const Footer = () => {
             <div className="col-span-2 md:col-span-3 xl:col-span-1 flex flex-col gap-5 min-[2500px]:gap-7">
               <Link href="#home" aria-label="JFR Medical Home" className="inline-block w-fit">
                 <img
-                  src="/medical/JFR-Medical/footer_logo.png"
+                  src="/medical/JFR-Medical/footer_logo.webp"
                   alt="JFR Medical Instruments GmbH"
                   className="h-10 sm:h-12 min-[2500px]:h-18 min-[3800px]:h-24 w-auto object-contain"
                 />

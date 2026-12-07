@@ -81,7 +81,7 @@ const Header = () => {
             aria-label="JFR Medical Home"
           >
             <img
-              src="/medical/JFR-Medical/logo.png"
+              src="/medical/JFR-Medical/logo.webp"
               alt="JFR Medical Instruments GmbH"
               className="h-8 sm:h-9 md:h-10 lg:h-11 min-[2500px]:h-16 min-[3800px]:h-24 w-auto object-contain"
             />

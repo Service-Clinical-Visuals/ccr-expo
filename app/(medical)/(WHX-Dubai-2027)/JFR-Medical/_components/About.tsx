@@ -80,7 +80,7 @@ const About = () => {
           >
             <div className="w-full max-w-[540px] xl:max-w-full flex items-center justify-center">
               <img
-                src="/medical/JFR-Medical/about.png"
+                src="/medical/JFR-Medical/about.webp"
                 alt="Respiratory anatomy illustration"
                 className="w-full h-auto max-h-[620px] min-[2500px]:max-h-[900px] min-[3800px]:max-h-[1200px] object-contain"
               />
