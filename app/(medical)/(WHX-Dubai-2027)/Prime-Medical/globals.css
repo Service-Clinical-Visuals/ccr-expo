@@ -1,0 +1,219 @@
+/**
+ * GLOBAL STYLES & RESPONSIVE ARCHITECTURE - PRIME MEDICAL SOLUTIONS
+ *
+ * 1. FLUID REM TYPOGRAPHY SYSTEM:
+ *    - Base typography (h1-h4, p, li, span, .button) uses REM units calculated from root 16px.
+ *    - Scaled across standardized viewport media queries:
+ *      * Small Mobile (<=480px): ~0.7x scale multiplier
+ *      * Mobile Landscape (481px-767px): ~0.8x scale multiplier
+ *      * Tablet (768px-1035px): ~0.9x scale multiplier
+ *      * Laptop (1036px-1279px): ~0.95x scale multiplier
+ *      * Desktop PC (1280px-2499px): 1.0x standard baseline
+ *      * Ultra-wide (2500px-3799px): ~1.5x scale multiplier
+ *      * 4K Ultra-wide (>=3800px): ~2.0x scale multiplier
+ *
+ * 2. PERCENTAGE-BASED RESPONSIVE CONTAINER (`.custom-container`):
+ *    - Width: 100% width with auto horizontal margins (`mx-auto`).
+ *    - Max-width: 90% on small mobile, 92% on mobile landscape, 90% on tablet/laptop/desktop/4K, 85% on ultra-wide.
+ *    - Content measure: Headings and intro text blocks apply `w-full max-w-full xl:max-w-[70%]` for optimal line length.
+ *
+ * 3. MEDIA & VIDEO RATIO:
+ *    - Uses `aspect-video` (16:9) or `aspect-[16/10]` with `object-cover` to prevent layout shift.
+ */
+
+@import url('https://fonts.googleapis.com/css2?family=Baloo+Thambi+2:wght@400;500;600;700;800&family=Orbitron:wght@400;500;600;700;800;900&display=swap');
+/* Scan only this site + shared app folders (keeps build memory low) */
+@import "tailwindcss" source(".");
+@source "../../../_components";
+@source "../../../_context";
+@source "../../../_hooks";
+@import "aos/dist/aos.css";
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #2A2A2A;
+  --font-primary: var(--font-orbitron, 'Orbitron'), 'Orbitron', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-baloo, 'Baloo Thambi 2'), 'Baloo Thambi 2', ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+  --breakpoint-lg: 64.75rem;
+}
+
+@theme inline {
+  --color-primary: #017582;
+  --color-primary-hover: #005C66;
+  --color-secondary: #1A252F;
+  --color-secondary-hover: #0F171E;
+  --color-dark-surface: #474747;
+  --color-footer-surface: #323232;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-muted: #4A4A4A;
+  --font-primary: var(--font-orbitron, 'Orbitron'), 'Orbitron', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-baloo, 'Baloo Thambi 2'), 'Baloo Thambi 2', ui-sans-serif, system-ui, sans-serif;
+}
+
+.prime-fonts {
+  --font-primary: var(--font-orbitron, 'Orbitron'), 'Orbitron', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-baloo, 'Baloo Thambi 2'), 'Baloo Thambi 2', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-secondary) !important;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-secondary);
+}
+
+.custom-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Base Typography (Desktop PC / 2K: 1280px - 2499px) */
+h1 { font-size: 1.875rem; /* 30px */ font-weight: 500; line-height: 1.5; font-family: var(--font-primary); }
+h2 { font-size: 1.625rem; /* 26px */ font-weight: 600; line-height: 1.5; font-family: var(--font-primary); }
+h3 { font-size: 1.125rem; /* 18px */ font-weight: 600; line-height: 1.5; font-family: var(--font-primary); }
+h4 { font-size: 1.0625rem; /* 17px */ font-weight: 600; line-height: 1.5; font-family: var(--font-secondary); }
+p, li { font-size: 1.0625rem; /* 17px */ font-weight: 400; line-height: 1.5; font-family: var(--font-secondary); }
+span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
+.navbar { font-size: 1.0625rem; /* 17px */ font-weight: 500; font-family: var(--font-primary); }
+.navbar span { font-size: inherit !important; font-family: inherit !important; }
+.footer-heading { font-size: 1.125rem; /* 18px */ font-weight: 600; line-height: 1.5; font-family: var(--font-primary); }
+.footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1.0625rem; /* 17px */ font-weight: 400; line-height: 1.5; font-family: var(--font-secondary); }
+.footer-body span { font-size: inherit !important; }
+.button { font-size: 1.0625rem; /* 17px */ font-weight: 500; font-family: var(--font-secondary) !important; }
+.button span { font-size: inherit !important; }
+
+/* Small Mobile (up to 480px) */
+/* Multiplier: ~0.7 */
+@media (max-width: 480px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 1.3125rem; /* ~21px */ }
+  h2 { font-size: 1.1375rem; /* ~18.2px */ }
+  h3 { font-size: 0.875rem; /* 14px */ }
+  h4 { font-size: 0.75rem; /* 12px */ }
+  p, li { font-size: 0.75rem; /* 12px */ }
+  span { font-size: 0.6125rem; /* 9.8px */ }
+  .navbar { font-size: 0.75rem; /* 12px */ }
+  .footer-heading { font-size: 0.875rem; /* 14px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.75rem; /* 12px */ }
+  .button { font-size: 0.75rem; /* 12px */ }
+}
+
+/* Mobile Landscape (481px - 767px) */
+/* Multiplier: ~0.8 */
+@media (min-width: 481px) and (max-width: 767px) {
+  .custom-container { max-width: 92%; }
+  h1 { font-size: 1.5rem; /* 24px */ }
+  h2 { font-size: 1.3rem; /* 20.8px */ }
+  h3 { font-size: 0.9rem; /* 14.4px */ }
+  h4 { font-size: 0.85rem; /* 13.6px */ }
+  p, li { font-size: 0.85rem; /* 13.6px */ }
+  span { font-size: 0.7rem; /* 11.2px */ }
+  .navbar { font-size: 0.85rem; /* 13.6px */ }
+  .footer-heading { font-size: 0.9rem; /* 14.4px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.85rem; /* 13.6px */ }
+  .button { font-size: 0.85rem; /* 13.6px */ }
+}
+
+/* Tablet (768px - 1035px) */
+/* Multiplier: ~0.9 */
+@media (min-width: 768px) and (max-width: 1035px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 1.6875rem; /* 27px */ }
+  h2 { font-size: 1.4625rem; /* 23.4px */ }
+  h3 { font-size: 1.0125rem; /* 16.2px */ }
+  h4 { font-size: 0.95625rem; /* 15.3px */ }
+  p, li { font-size: 0.95625rem; /* 15.3px */ }
+  span { font-size: 0.7875rem; /* 12.6px */ }
+  .navbar { font-size: 0.95625rem; /* 15.3px */ }
+  .footer-heading { font-size: 1.0125rem; /* 16.2px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.95625rem; /* 15.3px */ }
+  .button { font-size: 0.95625rem; /* 15.3px */ }
+}
+
+/* Laptop (1036px - 1279px) */
+/* Multiplier: ~0.95 */
+@media (min-width: 1036px) and (max-width: 1279px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 1.78125rem; /* 28.5px */ }
+  h2 { font-size: 1.54375rem; /* 24.7px */ }
+  h3 { font-size: 1.06875rem; /* 17.1px */ }
+  h4 { font-size: 1rem; /* 16px */ }
+  p, li { font-size: 1rem; /* 16px */ }
+  span { font-size: 0.83rem; /* 13.3px */ }
+  .navbar { font-size: 1rem; /* 16px */ }
+  .footer-heading { font-size: 1.06875rem; /* 17.1px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1rem; /* 16px */ }
+  .button { font-size: 1rem; /* 16px */ }
+}
+
+/* Desktop PC (1280px - 1999px) */
+@media (min-width: 1280px) and (max-width: 1999px) {
+  .custom-container { max-width: 90%; }
+}
+
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) */
+/* Multiplier: ~1.25 */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  h1 { font-size: 2.34375rem; /* 37.5px */ }
+  h2 { font-size: 2.03125rem; /* 32.5px */ }
+  h3 { font-size: 1.40625rem; /* 22.5px */ }
+  h4 { font-size: 1.328125rem; /* 21.25px */ }
+  p, li { font-size: 1.328125rem; /* 21.25px */ }
+  span { font-size: 1.09375rem; /* 17.5px */ }
+  .navbar { font-size: 1.328125rem; /* 21.25px */ }
+  .footer-heading { font-size: 1.40625rem; /* 22.5px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1.328125rem; /* 21.25px */ }
+  .button { font-size: 1.328125rem; /* 21.25px */ }
+}
+
+/* Ultra-wide (2500px - 3799px) */
+/* Multiplier: ~1.5 */
+@media (min-width: 2500px) and (max-width: 3799px) {
+  .custom-container { max-width: 85%; }
+  h1 { font-size: 2.8125rem; /* 45px */ }
+  h2 { font-size: 2.4375rem; /* 39px */ }
+  h3 { font-size: 1.6875rem; /* 27px */ }
+  h4 { font-size: 1.6rem; /* 25.6px */ }
+  p, li { font-size: 1.6rem; /* 25.6px */ }
+  span { font-size: 1.3125rem; /* 21px */ }
+  .navbar { font-size: 1.6rem; /* 25.6px */ }
+  .footer-heading { font-size: 1.6875rem; /* 27px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1.6rem; /* 25.6px */ }
+  .button { font-size: 1.6rem; /* 25.6px */ }
+}
+
+/* 4K Ultra-wide (3800px and above) */
+/* Multiplier: ~2.0 */
+@media (min-width: 3800px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 3.75rem; /* 60px */ }
+  h2 { font-size: 3.25rem; /* 52px */ }
+  h3 { font-size: 2.25rem; /* 36px */ }
+  h4 { font-size: 2.125rem; /* 34px */ }
+  p, li { font-size: 2.125rem; /* 34px */ }
+  span { font-size: 1.75rem; /* 28px */ }
+  .navbar { font-size: 2.125rem; /* 34px */ }
+  .footer-heading { font-size: 2.25rem; /* 36px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 2.125rem; /* 34px */ }
+  .button { font-size: 2.125rem; /* 34px */ }
+}

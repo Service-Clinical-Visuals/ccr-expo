@@ -1,0 +1,234 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap');
+/* Scan only this site + shared app folders (keeps build memory low) */
+@import "tailwindcss" source(".");
+@source "../../../_components";
+@source "../../../_context";
+@source "../../../_hooks";
+@import "aos/dist/aos.css";
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #202020;
+  --font-dm-sans: 'DM Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-primary: var(--font-space-grotesk), 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif;
+}
+
+@theme {
+  --breakpoint-lg: 64.75rem;
+  --breakpoint-wide: 81.3125rem;
+}
+
+@theme inline {
+  --color-primary: #688DA6;
+  --color-primary-hover: #53768F;
+  --color-primary-light: #96C0DD;
+  --color-navy: #000642;
+  --color-surface: #F7FAFC;
+  --color-surface-muted: #F4F4F4;
+  --color-border-subtle: #E2E8F0;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-primary: var(--font-space-grotesk), 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --font-footer: var(--font-dm-sans);
+}
+
+.inbentus-fonts {
+  --font-primary: var(--font-space-grotesk), 'Space Grotesk', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-inter), 'Inter', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-secondary);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-secondary);
+}
+
+.custom-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Base Typography (Desktop: 1280px - 2499px) */
+h1 { font-size: 1.875rem; /* 30px */ line-height: 1.267; font-weight: 700; font-family: var(--font-primary); }
+h2 { font-size: 1.5rem; /* 24px */ line-height: 1.29; font-weight: 700; letter-spacing: -0.0375em; font-family: var(--font-primary); }
+h3 { font-size: 1.375rem; /* 22px */ line-height: 1.27; font-weight: 700; font-family: var(--font-primary); }
+h4 { font-size: 1.125rem; /* 18px */ line-height: 1.33; font-weight: 600; font-family: var(--font-primary); }
+p, li { font-size: 1.0625rem; /* 17px */ line-height: 1.56; font-weight: 400; font-family: var(--font-secondary); }
+span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
+.eyebrow { font-size: 1rem; /* 16px */ line-height: 1.25; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase; font-family: var(--font-primary); }
+.navbar { font-size: 1.125rem; /* 18px */ line-height: 1.28; font-weight: 400; font-family: var(--font-primary); }
+.footer-heading { font-size: 1.25rem; /* 20px */ line-height: 1.3; font-weight: 700; font-family: var(--font-primary); }
+.footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1rem; /* 16px */ line-height: 1.625; font-weight: 400; font-family: var(--font-secondary); }
+.footer-body span { font-size: inherit !important; }
+.button { font-size: 0.875rem; /* 14px */ line-height: 1.43; font-weight: 600; font-family: var(--font-secondary); }
+
+/* Directional Smooth Button Color-Sweep Hover (no movement, button-only hover) */
+.btn-sweep {
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  transition: color 0.35s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-sweep::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--btn-hover-bg, #000642);
+  transform: scaleX(0);
+  transform-origin: left center;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+  z-index: -1;
+}
+
+.btn-sweep:hover::before {
+  transform: scaleX(1);
+}
+
+.btn-sweep-rtl::before {
+  transform-origin: right center;
+}
+
+.btn-sweep-btt::before {
+  transform: scaleY(0);
+  transform-origin: bottom center;
+}
+
+.btn-sweep-btt:hover::before {
+  transform: scaleY(1);
+}
+
+/* Small Mobile (up to 480px) — ~0.7x */
+@media (max-width: 480px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 1.3125rem; /* 21px */ }
+  h2 { font-size: 1.125rem; /* 18px */ }
+  h3 { font-size: 1rem; /* 16px */ }
+  h4 { font-size: 0.875rem; /* 14px */ }
+  p, li { font-size: 0.75rem; /* 12px */ }
+  span { font-size: 0.75rem; /* 12px */ }
+  .eyebrow { font-size: 0.75rem; /* 12px */ }
+  .navbar { font-size: 0.875rem; /* 14px */ }
+  .footer-heading { font-size: 0.9375rem; /* 15px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.8125rem; /* 13px */ }
+  .button { font-size: 0.75rem; /* 12px */ }
+}
+
+/* Mobile Landscape (481px - 767px) — ~0.8x */
+@media (min-width: 481px) and (max-width: 767px) {
+  .custom-container { max-width: 92%; }
+  h1 { font-size: 1.5rem; /* 24px */ }
+  h2 { font-size: 1.25rem; /* 20px */ }
+  h3 { font-size: 1.125rem; /* 18px */ }
+  h4 { font-size: 0.9375rem; /* 15px */ }
+  p, li { font-size: 0.85rem; /* 13.6px */ }
+  span { font-size: 0.75rem; /* 12px */ }
+  .eyebrow { font-size: 0.8125rem; /* 13px */ }
+  .navbar { font-size: 0.9375rem; /* 15px */ }
+  .footer-heading { font-size: 1rem; /* 16px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.875rem; /* 14px */ }
+  .button { font-size: 0.8125rem; /* 13px */ }
+}
+
+/* Tablet (768px - 1035px) — ~0.9x (tablet layout remains active up to 1035px) */
+@media (min-width: 768px) and (max-width: 1035px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 1.6875rem; /* 27px */ }
+  h2 { font-size: 1.375rem; /* 22px */ }
+  h3 { font-size: 1.25rem; /* 20px */ }
+  h4 { font-size: 1rem; /* 16px */ }
+  p, li { font-size: 0.95625rem; /* 15.3px */ }
+  span { font-size: 0.8125rem; /* 13px */ }
+  .eyebrow { font-size: 0.875rem; /* 14px */ }
+  .navbar { font-size: 1rem; /* 16px */ }
+  .footer-heading { font-size: 1.125rem; /* 18px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.9375rem; /* 15px */ }
+  .button { font-size: 0.8125rem; /* 13px */ }
+}
+
+/* Laptop (1036px - 1279px) — ~0.95x (desktop/laptop layout begins at 1036px) */
+@media (min-width: 1036px) and (max-width: 1279px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 1.75rem; /* 28px */ }
+  h2 { font-size: 1.4375rem; /* 23px */ }
+  h3 { font-size: 1.3125rem; /* 21px */ }
+  h4 { font-size: 1.0625rem; /* 17px */ }
+  p, li { font-size: 1rem; /* 16px */ }
+  span { font-size: 0.83rem; /* 13.3px */ }
+  .eyebrow { font-size: 0.9375rem; /* 15px */ }
+  .navbar { font-size: 1.0625rem; /* 17px */ }
+  .footer-heading { font-size: 1.1875rem; /* 19px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 0.9375rem; /* 15px */ }
+  .button { font-size: 0.875rem; /* 14px */ }
+}
+
+/* Desktop (1280px - 1999px) */
+@media (min-width: 1280px) and (max-width: 1999px) {
+  .custom-container { max-width: 90%; }
+}
+
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) — ~1.25x */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  h1 { font-size: 2.34375rem; /* 37.5px */ }
+  h2 { font-size: 1.875rem; /* 30px */ }
+  h3 { font-size: 1.71875rem; /* 27.5px */ }
+  h4 { font-size: 1.40625rem; /* 22.5px */ }
+  p, li { font-size: 1.328125rem; /* 21.25px */ }
+  span { font-size: 1.09375rem; /* 17.5px */ }
+  .eyebrow { font-size: 1.25rem; /* 20px */ }
+  .navbar { font-size: 1.40625rem; /* 22.5px */ }
+  .footer-heading { font-size: 1.5625rem; /* 25px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1.25rem; /* 20px */ }
+  .button { font-size: 1.09375rem; /* 17.5px */ }
+}
+
+/* Ultra-wide (2500px - 3799px) — ~1.5x */
+@media (min-width: 2500px) and (max-width: 3799px) {
+  .custom-container { max-width: 85%; }
+  h1 { font-size: 2.8125rem; /* 45px */ }
+  h2 { font-size: 2.25rem; /* 36px */ }
+  h3 { font-size: 2.0625rem; /* 33px */ }
+  h4 { font-size: 1.6875rem; /* 27px */ }
+  p, li { font-size: 1.6rem; /* 25.6px */ }
+  span { font-size: 1.3125rem; /* 21px */ }
+  .eyebrow { font-size: 1.5rem; /* 24px */ }
+  .navbar { font-size: 1.6875rem; /* 27px */ }
+  .footer-heading { font-size: 1.875rem; /* 30px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1.5rem; /* 24px */ }
+  .button { font-size: 1.3125rem; /* 21px */ }
+}
+
+/* 4K (3800px and above) — ~2.0x */
+@media (min-width: 3800px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 3.75rem; /* 60px */ }
+  h2 { font-size: 3rem; /* 48px */ }
+  h3 { font-size: 2.75rem; /* 44px */ }
+  h4 { font-size: 2.25rem; /* 36px */ }
+  p, li { font-size: 2.125rem; /* 34px */ }
+  span { font-size: 1.75rem; /* 28px */ }
+  .eyebrow { font-size: 2rem; /* 32px */ }
+  .navbar { font-size: 2.25rem; /* 36px */ }
+  .footer-heading { font-size: 2.5rem; /* 40px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 2rem; /* 32px */ }
+  .button { font-size: 1.75rem; /* 28px */ }
+}

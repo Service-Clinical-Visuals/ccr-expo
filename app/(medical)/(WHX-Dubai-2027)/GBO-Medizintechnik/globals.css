@@ -1,0 +1,217 @@
+/**
+ * GBO MEDIZINTECHNIK - GLOBAL STYLES & RESPONSIVE ARCHITECTURE
+ *
+ * 1. FLUID REM TYPOGRAPHY SYSTEM:
+ *    - Base typography (h1-h4, p, li, span, button) uses REM units calculated from root 16px.
+ *    - Scaled across standardized viewport media queries:
+ *      * Small Mobile (up to 480px): ~0.7x scale multiplier
+ *      * Mobile Landscape (481px-767px): ~0.8x scale multiplier
+ *      * Tablet (768px-1035px): ~0.9x scale multiplier (tablet layout active up to 1035px)
+ *      * Laptop (1036px-1279px): ~0.95x scale multiplier (desktop/laptop begins at 1036px)
+ *      * Desktop (1280px-2499px): 1.0x standard baseline
+ *      * Ultra-wide (2500px-3799px): ~1.5x scale multiplier
+ *      * 4K (3800px and above): ~2.0x scale multiplier
+ *
+ * 2. PERCENTAGE-BASED RESPONSIVE CONTAINER (`.custom-container`):
+ *    - Width: 100% width with auto horizontal margins (`mx-auto`).
+ *    - Max-width: 90% on small mobile, 92% on mobile landscape, 90% on tablet/laptop/desktop, 85% on ultra-wide, 90% on 4K.
+ *    - Content measure: Section headers & intro text blocks apply `w-full max-w-full xl:max-w-[70%]` where applicable.
+ *
+ * 3. MEDIA & VIDEO RATIO:
+ *    - Uses `aspect-video` (16:9) or `aspect-[16/10]` with `object-cover` to prevent layout shift.
+ */
+
+/* Scan only this site + shared app folders (keeps build memory low) */
+@import "tailwindcss" source(".");
+@source "../../../_components";
+@source "../../../_context";
+@source "../../../_hooks";
+@import "aos/dist/aos.css";
+
+* {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+}
+
+html,
+body {
+  scroll-behavior: smooth;
+}
+
+:root {
+  --background: #ffffff;
+  --foreground: #333333;
+}
+
+@theme inline {
+  --color-primary: #EA8C2B;
+  --color-primary-hover: #D47818;
+  --color-accent: #EC6707;
+  --color-secondary: #BF6100;
+  --color-surface: #F5F5F5;
+  --color-surface-alt: #EFEFEF;
+  --color-heading: #333333;
+  --color-body: #4A4A4A;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+}
+
+.gbo-fonts {
+  --font-primary: var(--font-cal-sans), 'Cal Sans', ui-sans-serif, system-ui, sans-serif;
+  --font-secondary: var(--font-outfit), 'Outfit', ui-sans-serif, system-ui, sans-serif;
+  font-family: var(--font-secondary);
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-secondary);
+}
+
+.custom-container {
+  width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Base Typography (Desktop: 1280px - 2499px) */
+h1 { font-size: 2.25rem; /* 36px */ line-height: 1.3; font-weight: 400; font-family: var(--font-primary); }
+h2 { font-size: 1.75rem; /* 28px */ line-height: 1.29; font-weight: 400; font-family: var(--font-primary); }
+h3 { font-size: 1.25rem; /* 20px */ line-height: 1.6; font-weight: 400; font-family: var(--font-primary); }
+h4 { font-size: 1.0625rem; /* 17px */ line-height: 1.65; font-weight: 400; font-family: var(--font-primary); }
+p, li { font-size: 1.0625rem; /* 17px */ line-height: 1.65; font-weight: 400; font-family: var(--font-secondary); }
+span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
+.navbar { font-size: 1.0625rem; /* 17px */ font-weight: 400; font-family: var(--font-secondary); }
+.navbar span { font-size: inherit !important; }
+.footer-heading { font-size: 1.25rem; /* 20px */ line-height: 1.6; font-weight: 400; font-family: var(--font-primary); }
+.footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1.0625rem; /* 17px */ line-height: 1.65; font-weight: 400; font-family: var(--font-secondary); }
+.footer-body span { font-size: inherit !important; }
+.button { font-size: 1.0625rem; /* 17px */ line-height: 1.65; font-weight: 400; font-family: var(--font-primary) !important; }
+.button span { font-size: inherit !important; }
+
+@keyframes gbo-skeleton-shimmer {
+  0% {
+    transform: translateX(-100%) skewX(-18deg);
+  }
+  100% {
+    transform: translateX(250%) skewX(-18deg);
+  }
+}
+
+.group:hover .gbo-hover-shimmer {
+  animation: gbo-skeleton-shimmer 1.15s ease-in-out infinite;
+}
+
+/* Small Mobile (up to 480px) - ~0.7x */
+@media (max-width: 480px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 1.575rem; /* ~25.2px */ }
+  h2 { font-size: 1.225rem; /* ~19.6px */ }
+  h3 { font-size: 0.875rem; /* 14px */ }
+  h4 { font-size: 0.75rem; /* 12px */ }
+  p, li { font-size: 0.75rem; /* 12px */ }
+  span { font-size: 0.6125rem; /* 9.8px */ }
+  .navbar { font-size: 0.75rem; /* 12px */ }
+  .footer-heading { font-size: 0.875rem; /* 14px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 0.75rem; /* 12px */ }
+  .button { font-size: 0.75rem; /* 12px */ }
+}
+
+/* Mobile Landscape (481px - 767px) - ~0.8x */
+@media (min-width: 481px) and (max-width: 767px) {
+  .custom-container { max-width: 92%; }
+  h1 { font-size: 1.8rem; /* 28.8px */ }
+  h2 { font-size: 1.4rem; /* 22.4px */ }
+  h3 { font-size: 1rem; /* 16px */ }
+  h4 { font-size: 0.85rem; /* 13.6px */ }
+  p, li { font-size: 0.85rem; /* 13.6px */ }
+  span { font-size: 0.7rem; /* 11.2px */ }
+  .navbar { font-size: 0.85rem; /* 13.6px */ }
+  .footer-heading { font-size: 1rem; /* 16px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 0.85rem; /* 13.6px */ }
+  .button { font-size: 0.85rem; /* 13.6px */ }
+}
+
+/* Tablet (768px - 1035px) - ~0.9x */
+@media (min-width: 768px) and (max-width: 1035px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 2.025rem; /* 32.4px */ }
+  h2 { font-size: 1.575rem; /* 25.2px */ }
+  h3 { font-size: 1.125rem; /* 18px */ }
+  h4 { font-size: 0.95625rem; /* 15.3px */ }
+  p, li { font-size: 0.95625rem; /* 15.3px */ }
+  span { font-size: 0.7875rem; /* 12.6px */ }
+  .navbar { font-size: 0.95625rem; /* 15.3px */ }
+  .footer-heading { font-size: 1.125rem; /* 18px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 0.95625rem; /* 15.3px */ }
+  .button { font-size: 0.95625rem; /* 15.3px */ }
+}
+
+/* Laptop (1036px - 1279px) - ~0.95x */
+@media (min-width: 1036px) and (max-width: 1279px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 2.1375rem; /* 34.2px */ }
+  h2 { font-size: 1.6625rem; /* 26.6px */ }
+  h3 { font-size: 1.1875rem; /* 19px */ }
+  h4 { font-size: 1rem; /* 16px */ }
+  p, li { font-size: 1rem; /* 16px */ }
+  span { font-size: 0.83rem; /* 13.3px */ }
+  .navbar { font-size: 1rem; /* 16px */ }
+  .footer-heading { font-size: 1.1875rem; /* 19px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 1rem; /* 16px */ }
+  .button { font-size: 1rem; /* 16px */ }
+}
+
+/* Desktop (1280px - 1999px) */
+@media (min-width: 1280px) and (max-width: 1999px) {
+  .custom-container { max-width: 90%; }
+}
+
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) - ~1.25x */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  h1 { font-size: 2.8125rem; /* 45px */ }
+  h2 { font-size: 2.1875rem; /* 35px */ }
+  h3 { font-size: 1.5625rem; /* 25px */ }
+  h4 { font-size: 1.328125rem; /* 21.25px */ }
+  p, li { font-size: 1.328125rem; /* 21.25px */ }
+  span { font-size: 1.09375rem; /* 17.5px */ }
+  .navbar { font-size: 1.328125rem; /* 21.25px */ }
+  .footer-heading { font-size: 1.5625rem; /* 25px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 1.328125rem; /* 21.25px */ }
+  .button { font-size: 1.328125rem; /* 21.25px */ }
+}
+
+/* Ultra-wide (2500px - 3799px) - ~1.5x */
+@media (min-width: 2500px) and (max-width: 3799px) {
+  .custom-container { max-width: 85%; }
+  h1 { font-size: 3.375rem; /* 54px */ }
+  h2 { font-size: 2.625rem; /* 42px */ }
+  h3 { font-size: 1.875rem; /* 30px */ }
+  h4 { font-size: 1.6rem; /* 25.6px */ }
+  p, li { font-size: 1.6rem; /* 25.6px */ }
+  span { font-size: 1.3125rem; /* 21px */ }
+  .navbar { font-size: 1.6rem; /* 25.6px */ }
+  .footer-heading { font-size: 1.875rem; /* 30px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 1.6rem; /* 25.6px */ }
+  .button { font-size: 1.6rem; /* 25.6px */ }
+}
+
+/* 4K (3800px and above) - ~2.0x */
+@media (min-width: 3800px) {
+  .custom-container { max-width: 90%; }
+  h1 { font-size: 4.5rem; /* 72px */ }
+  h2 { font-size: 3.5rem; /* 56px */ }
+  h3 { font-size: 2.5rem; /* 40px */ }
+  h4 { font-size: 2.125rem; /* 34px */ }
+  p, li { font-size: 2.125rem; /* 34px */ }
+  span { font-size: 1.75rem; /* 28px */ }
+  .navbar { font-size: 2.125rem; /* 34px */ }
+  .footer-heading { font-size: 2.5rem; /* 40px */ }
+  .footer-body, .footer-body a, .footer-body p { font-size: 2.125rem; /* 34px */ }
+  .button { font-size: 2.125rem; /* 34px */ }
+}
