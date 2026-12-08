@@ -1,0 +1,272 @@
+/* Fonts (Space Grotesk + DM Sans) are loaded via next/font in layout.tsx, which
+   overrides --font-head / --font-body below. */
+/* Scan only this site + shared app folders (keeps build memory low) */
+@import "tailwindcss" source(".");
+@source "../../../_components";
+@source "../../../_context";
+@source "../../../_hooks";
+@import "aos/dist/aos.css";
+
+/* ==========================================================================
+   Ingenious Medical theme
+   Rule: font sizes live ONLY here (as CSS variables per breakpoint).
+   ========================================================================== */
+
+@layer base {
+  :root {
+    --primary: #84BD00;          /* brand lime: eyebrows, active nav, CTAs, checks */
+    --primary-hover: #6E9F00;
+    --primary-dark: #4E7A00;     /* eyebrow on lime backgrounds */
+    --primary-soft: #EBF4DA;     /* pale green: badge card, newsletter */
+    --dark: #262826;             /* R&D card */
+    --panel: #434744;            /* text panel in Clarity section */
+    --footer: #454545;
+    --btn-dark: #3A3536;
+    --heading: #111111;
+    --body: #2B2B2B;
+    --border: #D9D9D9;
+    --font-head: 'Space Grotesk', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    /* Font scale (defaults = mobile portrait) */
+    --fs-header-link: 16px;
+    --fs-btn: 15px;
+    --fs-eyebrow: 13px;
+    --fs-banner-title: 24px;
+    --fs-section-title: 23px;
+    --fs-section-text: 15px;
+    --fs-card-title: 18px;
+    --fs-product-title: 17px;
+    --fs-card-text: 15px;
+    --fs-small: 14px;
+    --fs-footer-text: 15px;
+  }
+
+  html {
+    overflow-x: clip;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--body);
+    background-color: #ffffff;
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  section[id],
+  footer[id] {
+    scroll-margin-top: 80px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-head);
+  }
+}
+
+.font-head {
+  font-family: var(--font-head) !important;
+}
+
+.font-body {
+  font-family: var(--font-body) !important;
+}
+
+/* ---------- Container ---------- */
+.custom-container {
+  width: calc(100% - 32px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .custom-container {
+    width: 92%;
+  }
+}
+
+@media (min-width: 1280px) {
+  .custom-container {
+    width: 87.5%; /* 1680 / 1920 */
+  }
+}
+
+/* ---------- Typography classes ---------- */
+.header-link { font-size: var(--fs-header-link); line-height: 1.5; }
+.btn-text { font-size: var(--fs-btn); line-height: 1.4; }
+.eyebrow { font-size: var(--fs-eyebrow); line-height: 1.4; }
+.banner-title { font-size: var(--fs-banner-title); line-height: 1.3; }
+.section-title { font-size: var(--fs-section-title); line-height: 1.3; }
+.section-text { font-size: var(--fs-section-text); line-height: 1.75; }
+.card-title { font-size: var(--fs-card-title); line-height: 1.35; }
+.product-title { font-size: var(--fs-product-title); line-height: 1.3; }
+.card-text { font-size: var(--fs-card-text); line-height: 1.7; }
+.small-text { font-size: var(--fs-small); line-height: 1.6; }
+.footer-text { font-size: var(--fs-footer-text); line-height: 1.6; }
+
+/* ---------- Breakpoints ---------- */
+
+/* Mobile Landscape */
+@media (min-width: 481px) {
+  :root {
+    --fs-banner-title: 26px;
+    --fs-section-title: 25px;
+  }
+}
+
+/* Tablet */
+@media (min-width: 768px) {
+  :root {
+    --fs-header-link: 15px;
+    --fs-btn: 16px;
+    --fs-eyebrow: 14px;
+    --fs-banner-title: 30px;
+    --fs-section-title: 27px;
+    --fs-section-text: 15px;
+    --fs-card-title: 20px;
+    --fs-product-title: 18px;
+    --fs-card-text: 15px;
+    --fs-small: 14px;
+    --fs-footer-text: 15px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1280px) {
+  :root {
+    --fs-header-link: 14px;
+    --fs-btn: 16px;
+    --fs-eyebrow: 14px;
+    --fs-banner-title: 32px;
+    --fs-section-title: 28px;
+    --fs-section-text: 15px;
+    --fs-card-title: 20px;
+    --fs-product-title: 17px;
+    --fs-card-text: 15px;
+    --fs-small: 14px;
+    --fs-footer-text: 15px;
+  }
+}
+
+/* Full HD (design reference 1920) */
+@media (min-width: 1536px) {
+  :root {
+    --fs-header-link: 15px;
+    --fs-btn: 18px;
+    --fs-eyebrow: 15px;
+    --fs-banner-title: 36px;
+    --fs-section-title: 32px;
+    --fs-section-text: 16px;
+    --fs-card-title: 23px;
+    --fs-product-title: 21px;
+    --fs-card-text: 16px;
+    --fs-small: 16px;
+    --fs-footer-text: 16px;
+  }
+}
+
+/* Extra Large */
+@media (min-width: 1921px) {
+  :root {
+    --fs-header-link: 18px;
+    --fs-btn: 21px;
+    --fs-eyebrow: 18px;
+    --fs-banner-title: 42px;
+    --fs-section-title: 38px;
+    --fs-section-text: 19px;
+    --fs-card-title: 27px;
+    --fs-product-title: 25px;
+    --fs-card-text: 19px;
+    --fs-small: 19px;
+    --fs-footer-text: 19px;
+  }
+}
+
+/* 2K */
+@media (min-width: 2560px) {
+  :root {
+    --fs-header-link: 22px;
+    --fs-btn: 26px;
+    --fs-eyebrow: 22px;
+    --fs-banner-title: 54px;
+    --fs-section-title: 48px;
+    --fs-section-text: 24px;
+    --fs-card-title: 34px;
+    --fs-product-title: 31px;
+    --fs-card-text: 24px;
+    --fs-small: 24px;
+    --fs-footer-text: 24px;
+  }
+}
+
+/* 4K */
+@media (min-width: 3801px) {
+  :root {
+    --fs-header-link: 32px;
+    --fs-btn: 38px;
+    --fs-eyebrow: 32px;
+    --fs-banner-title: 80px;
+    --fs-section-title: 70px;
+    --fs-section-text: 35px;
+    --fs-card-title: 50px;
+    --fs-product-title: 46px;
+    --fs-card-text: 35px;
+    --fs-small: 35px;
+    --fs-footer-text: 35px;
+  }
+}
+
+/* ---------- Section backgrounds ---------- */
+.ing-bg-waves,
+.ing-bg-circuit,
+.ing-bg-hex {
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.ing-bg-waves {
+  background-color: #5A991E;
+  background-image: url("/medical/ingenious/bg1.webp");
+}
+
+.ing-bg-circuit {
+  background-color: var(--primary-soft);
+  background-image: url("/medical/ingenious/bg2.webp");
+}
+
+.ing-bg-hex {
+  background-color: #86BB33;
+  background-image: url("/medical/ingenious/bg3.webp");
+}
+
+/* ---------- Experience badge ---------- */
+@keyframes ing-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.ing-spin {
+  animation: ing-spin 22s linear infinite;
+  transform-origin: 50% 50%;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ing-spin {
+    animation: none;
+  }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
