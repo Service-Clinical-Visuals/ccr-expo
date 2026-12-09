@@ -182,10 +182,28 @@ h1 > *, h2 > *, h3 > *, h4 > *, h5 > *, h6 > * { font-family: inherit !important
   .swiper-pagination-bullet-active.custom-line-bullet { width: 62px !important; height: 12px !important; border-radius: 9999px !important; }
 }
 
-@media (min-width: 1920px) and (max-width: 2499px) {
+@media (min-width: 1920px) and (max-width: 1999px) {
   .custom-container { max-width: 90%; }
   .custom-line-bullet { width: 14px !important; height: 14px !important; border-radius: 50% !important; margin: 0 6px !important; }
   .swiper-pagination-bullet-active.custom-line-bullet { width: 72px !important; height: 14px !important; border-radius: 9999px !important; }
+}
+
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) - Multiplier: ~1.25 */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  h1 { font-size: 2.8125rem; /* 45px */}
+  h2 { font-size: 2.1875rem; /* 35px */}
+  h3 { font-size: 1.5625rem; /* 25px */}
+  h4 { font-size: 1.33333rem; /* 21.33px */}
+  p, li { font-size: 1.33333rem; /* 21.33px */}
+  span { font-size: 1.09375rem; /* 17.5px */}
+  .navbar { font-size: 1.33333rem; /* 21.33px */}
+  .footer-heading { font-size: 1.71875rem; /* 27.5px */}
+  .footer-body { font-size: 1.33333rem; /* 21.33px */}
+  .button { font-size: 1.33333rem; /* 21.33px */}
+  .number { font-size: 10rem; /* 160px */}
+  .custom-line-bullet { width: 18px !important; height: 18px !important; border-radius: 50% !important; margin: 0 8px !important; }
+  .swiper-pagination-bullet-active.custom-line-bullet { width: 92px !important; height: 18px !important; border-radius: 9999px !important; }
 }
 
 @media (min-width: 2500px) and (max-width: 3799px) {

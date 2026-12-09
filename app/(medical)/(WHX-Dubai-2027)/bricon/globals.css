@@ -164,8 +164,23 @@ span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
 }
 
 /* Desktop (1280px - 2499px) */
-@media (min-width: 1280px) and (max-width: 2499px) {
+@media (min-width: 1280px) and (max-width: 1999px) {
   .custom-container { max-width: 90%; }
+}
+
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) - Multiplier: ~1.25 */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  h1 { font-size: 3.125rem; /* 50px */ }
+  h2 { font-size: 2.34375rem; /* 37.5px */ }
+  h3 { font-size: 1.875rem; /* 30px */ }
+  h4 { font-size: 1.40625rem; /* 22.5px */ }
+  p, li { font-size: 1.29167rem; /* 20.67px */ }
+  span { font-size: 1.09375rem; /* 17.5px */ }
+  .navbar { font-size: 1.29167rem; /* 20.67px */ }
+  .footer-heading { font-size: 1.875rem; /* 30px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p { font-size: 1.33333rem; /* 21.33px */ }
+  .button { font-size: 1.29167rem; /* 20.67px */ }
 }
 
 /* Ultra-wide (2500px - 3799px) - ~1.5x */

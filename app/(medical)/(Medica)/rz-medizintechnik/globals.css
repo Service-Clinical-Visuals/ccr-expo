@@ -675,7 +675,7 @@ span {
 }
 
 /* Extra Large PC / 2K Screen (1920px - 2499px) — Covers 2360px */
-@media (min-width: 1920px) and (max-width: 2499px) {
+@media (min-width: 1920px) and (max-width: 1999px) {
   .custom-container {
     max-width: 90%;
   }
@@ -719,6 +719,143 @@ span {
   .header-btn { height: 50px !important; padding-left: 1.85rem !important; padding-right: 1.85rem !important; }
   .header-nav { gap: 2.5rem !important; }
   .button { font-size: 1.05rem; }
+}
+
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) - Multiplier: ~1.25 */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container {
+    max-width: 85%;
+  }
+
+  h1 {
+    font-size: 2.29167rem; /* 36.67px */
+  }
+
+  h2 {
+    font-size: 1.95833rem; /* 31.33px */
+  }
+
+  h3 {
+    font-size: 1.16667rem; /* 18.67px */
+  }
+
+  h4 {
+    font-size: 1rem; /* 16px */
+  }
+
+  p,
+  li {
+    font-size: 0.95833rem; /* 15.33px */
+  }
+
+  span {
+    font-size: 0.83333rem; /* 13.33px */
+  }
+
+  .navbar {
+    font-size: 0.95833rem; /* 15.33px */
+  }
+
+  .footer-heading {
+    font-size: 1.20833rem; /* 19.33px */
+    line-height: 1.35;
+  }
+
+  .footer-body {
+    font-size: 0.95833rem; /* 15.33px */
+    line-height: 1.65;
+  }
+
+  .footer-link {
+    font-size: 0.95833rem; /* 15.33px */
+    line-height: 1.65;
+  }
+
+  .footer-contact-icon {
+    width: 38px !important;
+    height: 38px !important;
+  }
+
+  .footer-social-icon {
+    width: 38px !important;
+    height: 38px !important;
+  }
+
+  .footer-logo {
+    width: 480px !important;
+  }
+
+  .footer-wave {
+    height: 420px !important;
+  }
+
+  .footer-form-wrapper {
+    max-width: 580px !important;
+    height: 80px !important;
+    border-radius: 20px !important;
+  }
+
+  .footer-input {
+    font-size: 18px !important;
+  }
+
+  .footer-btn {
+    font-size: 18px !important;
+    height: 60px !important;
+    padding: 0 36px !important;
+    border-radius: 12px !important;
+  }
+
+  .footer-copyright {
+    font-size: 16px !important;
+  }
+
+  .footer-col-items {
+    gap: 1.75rem !important;
+  }
+
+  .footer-contact-row {
+    gap: 1.75rem !important;
+  }
+
+  .footer-social-wrapper {
+    gap: 2.5rem !important;
+  }
+
+  .footer-address-text {
+    max-width: 520px !important;
+  }
+
+  .footer-body-section {
+    padding-bottom: 6.5rem !important;
+  }
+
+  .footer-main-grid {
+    gap: 6rem !important;
+  }
+
+  .footer-copyright-bar {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+
+  .whoweare-section { padding-top: 10rem !important; padding-bottom: 10rem !important; }
+  .whoweare-grid { gap: 7rem !important; }
+  .whoweare-text-col { gap: 3rem !important; }
+  .whoweare-img-col { gap: 2.5rem !important; }
+  .whoweare-img-wrapper { border-radius: 24px !important; }
+  .whoweare-img-top { height: 860px !important; }
+  .whoweare-img-bottom-grid { gap: 2.5rem !important; }
+  .whoweare-img-bottom { height: 430px !important; }
+  .whoweare-feature-icon { width: 42px !important; height: 42px !important; }
+  .header-bar { height: 124px !important; }
+  .header-logo { width: 380px !important; }
+  .header-btn { height: 62px !important; padding-left: 2.25rem !important; padding-right: 2.25rem !important; }
+  .header-nav { gap: 3.5rem !important; }
+
+  .button {
+    font-size: 0.95833rem; /* 15.33px */
+  }
 }
 
 /* Ultra-wide Screen / Max Cover (2500px - 3799px) */

@@ -341,6 +341,47 @@ body {
   }
 }
 
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) - Multiplier: ~1.25 */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  .telemed-header-wrapper {
+    padding-top: 2.5rem;
+  }
+  .telemed-header-bar {
+    height: 126px;
+    padding-left: 3.5rem;
+    padding-right: 3.5rem;
+  }
+  .header-brand-icon {
+    width: 64px;
+    height: 64px;
+  }
+  .header-brand-title {
+    font-size: 34px;
+  }
+  .header-brand-sub {
+    font-size: 17px;
+  }
+  .header-nav-list {
+    gap: 3.5rem;
+  }
+  .header-nav-link {
+    font-size: 28px;
+  }
+  .header-home-underline {
+    width: 74px;
+    height: 7px;
+  }
+  .header-cta-btn {
+    padding: 1.15rem 2.8rem;
+    font-size: 26px;
+  }
+  .header-cta-arrow {
+    width: 28px;
+    height: 28px;
+  }
+}
+
 /* Ultra-wide Screen: 2500px - 3799px */
 @media (min-width: 2500px) {
   .telemed-header-wrapper {
@@ -656,7 +697,7 @@ h6 span {
 }
 
 /* Extra Large PC / 2K Screen (1920px - 2499px) */
-@media (min-width: 1920px) and (max-width: 2499px) {
+@media (min-width: 1920px) and (max-width: 1999px) {
   .custom-container {
     max-width: 90%;
   }

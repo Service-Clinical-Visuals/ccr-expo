@@ -185,8 +185,24 @@ span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
 }
 
 /* Extra Large PC / 2K Screen (1920px - 2499px) */
-@media (min-width: 1920px) and (max-width: 2499px) {
+@media (min-width: 1920px) and (max-width: 1999px) {
   .custom-container { max-width: 90%; }
+}
+
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) - Multiplier: ~1.25 */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  h1 { font-size: 2.8125rem; /* 45px */ }
+  h2 { font-size: 2.5rem; /* 40px */ }
+  h3 { font-size: 1.875rem; /* 30px */ }
+  h4 { font-size: 1.5625rem; /* 25px */ }
+  p, li { font-size: 1.25rem; /* 20px */ }
+  span { font-size: 1.09375rem; /* 17.5px */ }
+  .navbar { font-size: 1.25rem; /* 20px */ }
+  .footer-heading { font-size: 1.5625rem; /* 25px */ }
+  .footer-body, .footer-body a, .footer-body span, .footer-body p, footer a:not(.footer-heading), footer p:not(.footer-heading), footer span:not(.footer-heading), footer li, .navbar, .navbar span, nav a, nav a span, .read-more { font-size: 1.5rem !important; }
+  .button { font-size: 1.25rem; /* 20px */ }
+  .number { font-size: 10rem; /* 160px */}
 }
 
 /* Ultra-wide Screen / Max Cover (2500px - 3799px) */

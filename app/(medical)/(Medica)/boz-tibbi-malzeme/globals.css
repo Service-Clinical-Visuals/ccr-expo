@@ -132,6 +132,27 @@ span { font-size: 0.875rem; /* 14px */ font-family: 'Outfit', var(--font-seconda
     margin-top: 2rem !important;
   }
 }
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) - Multiplier: ~1.25 */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  .custom-boz-bullet,
+  .swiper-pagination-bullet.custom-boz-bullet,
+  #experience .swiper-pagination-bullet,
+  #blogs .swiper-pagination-bullet {
+    width: 22px !important;
+    height: 22px !important;
+    margin: 0 9px !important;
+  }
+  .swiper-pagination-bullet-active.custom-boz-bullet,
+  #experience .swiper-pagination-bullet-active,
+  #blogs .swiper-pagination-bullet-active {
+    width: 110px !important;
+  }
+  .swiper-pagination {
+    margin-top: 3rem !important;
+  }
+}
+
 @media (min-width: 2500px) {
   .custom-boz-bullet,
   .swiper-pagination-bullet.custom-boz-bullet,
@@ -248,7 +269,7 @@ span { font-size: 0.875rem; /* 14px */ font-family: 'Outfit', var(--font-seconda
 }
 
 /* Extra Large PC / 2K Screen (1920px - 2499px) */
-@media (min-width: 1920px) and (max-width: 2499px) {
+@media (min-width: 1920px) and (max-width: 1999px) {
   .custom-container { max-width: 90%; }
 }
 

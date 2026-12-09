@@ -276,13 +276,29 @@ span {
 /* ========================================================
    5. Desktop PC Screen (1280px - 2499px)
    ======================================================== */
-@media (min-width: 1280px) and (max-width: 2499px) {
+@media (min-width: 1280px) and (max-width: 1999px) {
   .custom-container { max-width: 90%; }
 }
 
 /* ========================================================
    6. Ultra-wide Screen / 2K-3K (2500px - 3799px) - Multiplier: ~1.5x
    ======================================================== */
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) - Multiplier: ~1.25 */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  h1 { font-size: 2.8125rem; /* 45px */ }
+  h2 { font-size: 2.5rem; /* 40px */ }
+  h3 { font-size: 1.875rem; /* 30px */ }
+  h4 { font-size: 1.5625rem; /* 25px */ }
+  p, li { font-size: 1.25rem; /* 20px */ }
+  span { font-size: 1.04167rem; /* 16.67px */ }
+  .eyebrow { font-size: 1.25rem; /* 20px */ }
+  .navbar { font-size: 1.25rem; /* 20px */ }
+  .footer-heading { font-size: 1.5625rem; /* 25px */ }
+  .footer-body { font-size: 1.25rem; /* 20px */ }
+  .button { font-size: 1.25rem; /* 20px */ }
+}
+
 @media (min-width: 2500px) and (max-width: 3799px) {
   .custom-container { max-width: 85%; }
   h1 { font-size: 3.375rem; /* 54px */ }

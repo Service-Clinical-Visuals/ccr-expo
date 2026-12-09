@@ -237,12 +237,35 @@ span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
 }
 
 /* Extra Large PC / 2K Screen (1920px - 2499px) */
-@media (min-width: 1920px) and (max-width: 2499px) {
+@media (min-width: 1920px) and (max-width: 1999px) {
   .custom-container { max-width: 90%; }
   .chm-btn-pill { height: 3.5rem !important; padding-left: 1.75rem !important; padding-right: 1.75rem !important; }
   .chm-btn-circle { width: 3.5rem !important; height: 3.5rem !important; }
   .chm-btn-text { font-size: calc(1.15rem - 1px) !important; }
   .chm-btn-arrow { width: 1.25rem !important; height: 1.25rem !important; }
+}
+
+/* 2K Screen (2000px - 2499px, e.g. 2360x1640) - Multiplier: ~1.25 */
+@media (min-width: 2000px) and (max-width: 2499px) {
+  .custom-container { max-width: 88%; }
+  h1 { font-size: 2.8125rem; /* 45px */ }
+  h2 { font-size: 2.5rem; /* 40px */ }
+  h3 { font-size: 1.5625rem; /* 25px */ }
+  h4 { font-size: 1.33333rem; /* 21.33px */ }
+  p, li { font-size: 1.33333rem; /* 21.33px */ }
+  span { font-size: 1.09375rem; /* 17.5px */ }
+  .navbar, .navbar a, .navbar span { font-size: 1.33333rem; /* 21.33px */ }
+  .footer-heading { font-size: 1.5625rem; /* 25px */ }
+  .footer-body { font-size: 1.33333rem; /* 21.33px */ }
+  .button { font-size: calc(1.6rem - 1px) !important; /* 24.6px (25.6px para - 1px) */ }
+  .number { font-size: 10rem; /* 160px */}
+  .swiper-pagination, .custom-pagination { gap: 12px !important; }
+  .swiper-pagination-bullet, .chm-bullet { width: 14px !important; height: 14px !important; }
+  .swiper-pagination-bullet-active, .chm-bullet.swiper-pagination-bullet-active { width: 96px !important; height: 14px !important; }
+  .chm-btn-pill { height: 4rem !important; padding-left: 2.5rem !important; padding-right: 2.5rem !important; }
+  .chm-btn-circle { width: 4rem !important; height: 4rem !important; }
+  .chm-btn-text { font-size: calc(1.6rem - 1px) !important; }
+  .chm-btn-arrow { width: 2rem !important; height: 2rem !important; }
 }
 
 /* Ultra-wide Screen / 2K Max Cover (2500px - 3799px) */
