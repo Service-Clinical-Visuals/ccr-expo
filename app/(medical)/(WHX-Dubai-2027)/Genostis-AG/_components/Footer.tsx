@@ -43,9 +43,9 @@ const Footer = () => {
     >
       <div className="custom-container relative z-10 flex flex-col gap-10 sm:gap-12 min-[2500px]:gap-16 min-[3800px]:gap-24">
         {/* Main Footer Grid */}
-        <div className="grid grid-cols-2 md:max-[1035px]:grid-cols-3 min-[1036px]:grid-cols-12 gap-8 sm:gap-6 lg:gap-8 min-[2500px]:gap-12 min-[3800px]:gap-16 items-start">
+        <div className="grid grid-cols-2 md:max-[1035px]:grid-cols-4 min-[1036px]:grid-cols-12 gap-x-6 gap-y-8 sm:gap-8 min-[2500px]:gap-12 min-[3800px]:gap-16 items-start">
           {/* Col 1: Logo & Company Summary (vertically centered to right columns on desktop) */}
-          <div className="flex flex-col gap-8 sm:gap-10 min-[1036px]:gap-12 min-[2500px]:gap-16 col-span-2 md:max-[1035px]:col-span-3 min-[1036px]:col-span-4 min-[1036px]:self-center">
+          <div className="flex flex-col gap-6 sm:gap-8 min-[1036px]:gap-12 min-[2500px]:gap-16 col-span-2 md:max-[1035px]:col-span-4 min-[1036px]:col-span-4 min-[1036px]:self-center">
             <Link
               href="#home"
               className="inline-block overflow-visible"
@@ -54,13 +54,13 @@ const Footer = () => {
               <img
                 src="/medical/Genostis AG/logo.webp"
                 alt="Genostis AG Logo"
-                className="h-12 sm:h-14 md:h-16 min-[1920px]:h-20 min-[2500px]:h-[100px] min-[3800px]:h-[150px] w-auto object-contain transform scale-[1.4] sm:scale-[1.6] min-[1036px]:scale-[1.75] min-[2500px]:scale-[2] min-[3800px]:scale-[2.25] origin-left transition-transform"
+                className="h-10 sm:h-12 md:h-14 min-[1036px]:h-16 min-[1920px]:h-20 min-[2500px]:h-[100px] min-[3800px]:h-[150px] w-auto object-contain transform scale-[1.25] sm:scale-[1.4] min-[1036px]:scale-[1.75] min-[2500px]:scale-[2] min-[3800px]:scale-[2.25] origin-left transition-transform"
               />
             </Link>
             <Typography
               variant="footer-body"
               color="white"
-              className="text-white/95 leading-[1.5] max-w-md"
+              className="text-white/95 leading-[1.5] w-full max-w-full"
             >
               Swiss manufacturer of cost-effective osteosynthesis implant
               systems with EU-MDR certification and FDA clearance, ensuring
@@ -130,14 +130,14 @@ const Footer = () => {
           </div>
 
           {/* Col 5: Contact Us */}
-          <div className="flex flex-col gap-3 min-[2500px]:gap-5 min-[3800px]:gap-7 col-span-2 md:max-[1035px]:col-span-1 min-[1036px]:col-span-2">
+          <div className="flex flex-col gap-3 min-[2500px]:gap-5 min-[3800px]:gap-7 col-span-1 min-[1036px]:col-span-2 min-w-0">
             <Typography variant="footer-heading" color="white">
               Contact Us
             </Typography>
-            <div className="flex flex-col gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6">
+            <div className="flex flex-col gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6 min-w-0">
               <a
                 href="tel:+41325529930"
-                className="flex items-center gap-2.5 min-[1920px]:gap-3 min-[2500px]:gap-4 min-[3800px]:gap-6 hover:text-white transition-colors group"
+                className="flex items-center gap-2.5 min-[1920px]:gap-3 min-[2500px]:gap-4 min-[3800px]:gap-6 hover:text-white transition-colors group min-w-0"
               >
                 <Phone className="w-4 h-4 min-[1920px]:w-5 min-[1920px]:h-5 min-[2500px]:w-7 min-[2500px]:h-7 min-[3800px]:w-10 min-[3800px]:h-10 shrink-0 text-white" />
                 <Typography
@@ -151,13 +151,13 @@ const Footer = () => {
 
               <a
                 href="mailto:welcome@genostis.com"
-                className="flex items-center gap-2.5 min-[1920px]:gap-3 min-[2500px]:gap-4 min-[3800px]:gap-6 hover:text-white transition-colors group"
+                className="flex items-center gap-2.5 min-[1920px]:gap-3 min-[2500px]:gap-4 min-[3800px]:gap-6 hover:text-white transition-colors group min-w-0"
               >
                 <Mail className="w-4 h-4 min-[1920px]:w-5 min-[1920px]:h-5 min-[2500px]:w-7 min-[2500px]:h-7 min-[3800px]:w-10 min-[3800px]:h-10 shrink-0 text-white" />
                 <Typography
                   variant="footer-body"
                   color="white"
-                  className="text-white/90 group-hover:text-white break-all sm:break-normal !p-0 !m-0 transition-colors"
+                  className="text-white/90 group-hover:text-white break-all min-[1036px]:break-normal !p-0 !m-0 transition-colors"
                 >
                   welcome@genostis.com
                 </Typography>

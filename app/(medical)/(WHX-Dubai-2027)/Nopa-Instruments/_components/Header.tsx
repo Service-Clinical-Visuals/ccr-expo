@@ -86,11 +86,11 @@ const Header = () => {
                 className="h-8 sm:h-9 min-[1036px]:h-9 xl:h-[45px] min-[2500px]:h-[68px] min-[3800px]:h-[92px] w-auto object-contain transform scale-[1.75] sm:scale-[1.85] min-[1036px]:scale-[1.95] min-[2000px]:scale-[2.1] min-[2500px]:scale-[2.25] min-[3800px]:scale-[2.5] origin-left transition-transform"
               />
             </Link>
-            <div className="hidden xl:block w-[2px] h-8 xl:h-[48px] min-[2500px]:h-[68px] min-[3800px]:h-[96px] bg-[#D9D9D9]" />
+            <div className="hidden min-[1491px]:block w-[2px] h-8 xl:h-[48px] min-[2500px]:h-[68px] min-[3800px]:h-[96px] bg-[#D9D9D9]" />
           </div>
 
-          {/* Center: Desktop Navigation horizontally centered (1280px+) */}
-          <nav className="hidden xl:flex items-center justify-center gap-3.5 xl:gap-6 2xl:gap-8 min-[2500px]:gap-12 min-[3800px]:gap-16 absolute left-1/2 -translate-x-1/2">
+          {/* Center: Desktop Navigation horizontally centered (1491px+) */}
+          <nav className="hidden min-[1491px]:flex items-center justify-center gap-3.5 xl:gap-6 2xl:gap-8 min-[2500px]:gap-12 min-[3800px]:gap-16 absolute left-1/2 -translate-x-1/2">
             {navLinks.map((link) => {
               const isActive = activeLink === link.id;
               return (
@@ -116,8 +116,8 @@ const Header = () => {
             })}
           </nav>
 
-          {/* Right: Divider + Action Icons & Login (1280px+) */}
-          <div className="hidden xl:flex items-center gap-4 xl:gap-6 min-[2500px]:gap-10 shrink-0">
+          {/* Right: Divider + Action Icons & Login (1491px+) */}
+          <div className="hidden min-[1491px]:flex items-center gap-4 xl:gap-6 min-[2500px]:gap-10 shrink-0">
             <div className="w-[2px] h-10 xl:h-[58px] min-[2500px]:h-[80px] min-[3800px]:h-[110px] bg-[#D9D9D9]" />
 
             <div className="flex items-center gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6">
@@ -154,8 +154,8 @@ const Header = () => {
             </div>
           </div>
 
-          {/* Mobile / Tablet Hamburger Toggle (active up to 1279px) */}
-          <div className="xl:hidden flex items-center">
+          {/* Mobile / Tablet Hamburger Toggle (active up to 1490px) */}
+          <div className="min-[1491px]:hidden flex items-center">
             <button
               type="button"
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -171,9 +171,9 @@ const Header = () => {
           </div>
         </div>
 
-        {/* Mobile / Tablet Smooth Accordion Navigation Drawer (active up to 1279px) */}
+        {/* Mobile / Tablet Smooth Accordion Navigation Drawer (active up to 1490px) */}
         <div
-          className={`xl:hidden grid transition-all duration-350 ease-in-out ${
+          className={`min-[1491px]:hidden grid transition-all duration-350 ease-in-out ${
             mobileMenuOpen
               ? "grid-rows-[1fr] opacity-100 pb-6 pt-2 border-t border-gray-100"
               : "grid-rows-[0fr] opacity-0 pointer-events-none"

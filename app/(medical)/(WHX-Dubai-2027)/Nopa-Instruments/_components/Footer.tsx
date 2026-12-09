@@ -58,25 +58,25 @@ const Footer = () => {
     >
       <div className="custom-container flex flex-col gap-6 min-[2500px]:gap-10">
         {/* Main Footer Content */}
-        <div className="flex flex-col xl:flex-row items-stretch justify-between gap-10 xl:gap-14 min-[2500px]:gap-20">
-          {/* Left: Logo & Description (vertically centered relative to right columns) */}
-          <div className="w-full xl:w-[28%] flex flex-col justify-center gap-12 min-[2500px]:gap-16">
+        <div className="flex flex-col min-[1301px]:flex-row items-stretch justify-between gap-8 sm:gap-10 min-[1301px]:gap-14 min-[2500px]:gap-20">
+          {/* Left: Logo & Description (vertically centered relative to right columns on desktop) */}
+          <div className="w-full min-[1301px]:w-[28%] flex flex-col justify-center gap-5 sm:gap-7 min-[1301px]:gap-12 min-[2500px]:gap-16">
             <Link
               href="#home"
-              className="inline-block overflow-visible"
+              className="inline-block overflow-visible w-fit"
               aria-label="Nopa Instruments Home"
             >
               <img
                 src="/medical/Nopa Instruments/footer_logo.webp"
                 alt="Nopa Instruments Logo"
-                className="h-12 sm:h-14 xl:h-[70px] min-[2500px]:h-[100px] min-[3800px]:h-[140px] w-auto object-contain transform scale-[1.85] sm:scale-[2] min-[2000px]:scale-[2.15] min-[2500px]:scale-[2.3] min-[3800px]:scale-[2.5] origin-left transition-transform"
+                className="h-9 sm:h-11 md:h-12 min-[1301px]:h-[70px] min-[2500px]:h-[100px] min-[3800px]:h-[140px] w-auto object-contain transform scale-125 sm:scale-140 min-[1301px]:scale-[2] min-[2000px]:scale-[2.15] min-[2500px]:scale-[2.3] min-[3800px]:scale-[2.5] origin-left transition-transform"
               />
             </Link>
 
             <Typography
               variant="footer-body"
               color="white"
-              className="text-white/90 leading-relaxed"
+              className="text-white/90 leading-relaxed w-full max-w-full"
             >
               Nopa Instruments is a trusted German manufacturer of surgical,
               endoscopic, dental and veterinary instruments, supplying quality
@@ -85,14 +85,20 @@ const Footer = () => {
             </Typography>
           </div>
 
-          {/* Vertical Red Divider (1280px+) */}
+          {/* Horizontal Red Divider on Mobile & Tablet (<=1300px) */}
           <div
             aria-hidden="true"
-            className="hidden xl:block w-[2px] self-stretch bg-[#D20202] shrink-0"
+            className="min-[1301px]:hidden w-full h-[2px] bg-[#D20202]"
           />
 
-          {/* Right: 4 Columns Grid */}
-          <div className="w-full xl:flex-1 grid grid-cols-2 md:grid-cols-4 gap-8 xl:gap-10 min-[2500px]:gap-16 items-start">
+          {/* Vertical Red Divider on Desktop (1301px+) */}
+          <div
+            aria-hidden="true"
+            className="hidden min-[1301px]:block w-[2px] self-stretch bg-[#D20202] shrink-0"
+          />
+
+          {/* Right: 4 Columns Grid (2x2 balanced on mobile, 4-col row on tablet & desktop) */}
+          <div className="w-full min-[1301px]:flex-1 grid grid-cols-2 md:grid-cols-4 gap-x-6 gap-y-8 min-[1301px]:gap-10 min-[2500px]:gap-16 items-start">
             {/* Col 1: Quick Link */}
             <div className="flex flex-col gap-3 min-[2500px]:gap-5">
               <Typography variant="footer-heading" color="white">
@@ -132,38 +138,38 @@ const Footer = () => {
             </div>
 
             {/* Col 3: Contact */}
-            <div className="flex flex-col gap-3 min-[2500px]:gap-5 col-span-2 md:col-span-1">
+            <div className="flex flex-col gap-3 min-[2500px]:gap-5 min-w-0">
               <Typography variant="footer-heading" color="white">
                 Contact :
               </Typography>
               <div className="flex flex-col gap-3 min-[2500px]:gap-4">
                 <a
                   href="tel:+49746294900"
-                  className="flex items-center gap-3 min-[2500px]:gap-4 text-white/85 hover:text-white transition-colors"
+                  className="flex items-center gap-2.5 sm:gap-3 min-[2500px]:gap-4 text-white/85 hover:text-white transition-colors"
                 >
                   <SolidPhoneIcon
-                    className="w-5 h-5 min-[2500px]:w-7 min-[2500px]:h-7 min-[3800px]:w-9 min-[3800px]:h-9 shrink-0 text-white"
+                    className="w-4 h-4 sm:w-5 sm:h-5 min-[2500px]:w-7 min-[2500px]:h-7 min-[3800px]:w-9 min-[3800px]:h-9 shrink-0 text-white"
                   />
-                  <Typography variant="footer-body" color="white">
+                  <Typography variant="footer-body" color="white" className="break-words">
                     +49 (0)7462 9490-0
                   </Typography>
                 </a>
 
                 <a
                   href="mailto:info@nopa.de"
-                  className="flex items-center gap-3 min-[2500px]:gap-4 text-white/85 hover:text-white transition-colors"
+                  className="flex items-center gap-2.5 sm:gap-3 min-[2500px]:gap-4 text-white/85 hover:text-white transition-colors"
                 >
                   <SolidMailIcon
-                    className="w-5 h-5 min-[2500px]:w-7 min-[2500px]:h-7 min-[3800px]:w-9 min-[3800px]:h-9 shrink-0 text-white"
+                    className="w-4 h-4 sm:w-5 sm:h-5 min-[2500px]:w-7 min-[2500px]:h-7 min-[3800px]:w-9 min-[3800px]:h-9 shrink-0 text-white"
                   />
-                  <Typography variant="footer-body" color="white">
+                  <Typography variant="footer-body" color="white" className="break-all sm:break-normal">
                     info@nopa.de
                   </Typography>
                 </a>
 
-                <div className="flex items-start gap-3 min-[2500px]:gap-4 text-white/85">
+                <div className="flex items-start gap-2.5 sm:gap-3 min-[2500px]:gap-4 text-white/85">
                   <SolidPinIcon
-                    className="w-5 h-5 min-[2500px]:w-7 min-[2500px]:h-7 min-[3800px]:w-9 min-[3800px]:h-9 shrink-0 text-white mt-1"
+                    className="w-4 h-4 sm:w-5 sm:h-5 min-[2500px]:w-7 min-[2500px]:h-7 min-[3800px]:w-9 min-[3800px]:h-9 shrink-0 text-white mt-1"
                   />
                   <Typography variant="footer-body" color="white">
                     nopa instruments Medizintechnik GmbH
@@ -177,17 +183,17 @@ const Footer = () => {
             </div>
 
             {/* Col 4: Follow Us */}
-            <div className="flex flex-col gap-4 min-[2500px]:gap-6">
+            <div className="flex flex-col gap-4 min-[2500px]:gap-6 min-w-0">
               <Typography variant="footer-heading" color="white">
                 Follow Us :
               </Typography>
-              <div className="flex items-center gap-5 min-[2500px]:gap-7">
+              <div className="flex items-center gap-4 sm:gap-5 min-[2500px]:gap-7">
                 <a
                   href="#contact"
                   aria-label="LinkedIn"
                   className="text-white/90 hover:text-white transition-transform hover:scale-110"
                 >
-                  <FaLinkedinIn className="w-6 h-6 min-[2500px]:w-9 min-[2500px]:h-9 min-[3800px]:w-12 min-[3800px]:h-12" />
+                  <FaLinkedinIn className="w-5 h-5 sm:w-6 sm:h-6 min-[2500px]:w-9 min-[2500px]:h-9 min-[3800px]:w-12 min-[3800px]:h-12" />
                 </a>
                 <a
                   href="#contact"
@@ -197,7 +203,7 @@ const Footer = () => {
                   <svg
                     viewBox="0 0 24 24"
                     fill="currentColor"
-                    className="w-6 h-6 min-[2500px]:w-9 min-[2500px]:h-9 min-[3800px]:w-12 min-[3800px]:h-12"
+                    className="w-5 h-5 sm:w-6 sm:h-6 min-[2500px]:w-9 min-[2500px]:h-9 min-[3800px]:w-12 min-[3800px]:h-12"
                     aria-hidden="true"
                   >
                     <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z" />
@@ -208,7 +214,7 @@ const Footer = () => {
                   aria-label="Instagram"
                   className="text-white/90 hover:text-white transition-transform hover:scale-110"
                 >
-                  <FaInstagram className="w-6 h-6 min-[2500px]:w-9 min-[2500px]:h-9 min-[3800px]:w-12 min-[3800px]:h-12" />
+                  <FaInstagram className="w-5 h-5 sm:w-6 sm:h-6 min-[2500px]:w-9 min-[2500px]:h-9 min-[3800px]:w-12 min-[3800px]:h-12" />
                 </a>
               </div>
             </div>

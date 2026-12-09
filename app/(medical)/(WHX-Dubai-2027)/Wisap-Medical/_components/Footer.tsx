@@ -46,9 +46,9 @@ const Footer = () => {
       className="w-full bg-[#F8F8F8] text-[#202020] py-12 sm:py-14 xl:py-16 min-[2500px]:py-24 min-[3800px]:py-32 overflow-hidden"
     >
       <div className="custom-container">
-        <div className="grid grid-cols-1 md:max-[1299px]:grid-cols-2 min-[1300px]:grid-cols-12 gap-8 sm:gap-10 min-[2500px]:gap-14 items-start">
+        <div className="grid grid-cols-2 md:max-[1299px]:grid-cols-3 min-[1300px]:grid-cols-12 gap-x-6 gap-y-8 sm:gap-x-8 sm:gap-y-10 min-[2500px]:gap-14 items-start">
           {/* Col 1: Logo & Description */}
-          <div className="md:max-[1299px]:col-span-2 min-[1300px]:col-span-3 flex flex-col gap-5 min-[2500px]:gap-7">
+          <div className="col-span-2 md:max-[1299px]:col-span-3 min-[1300px]:col-span-3 flex flex-col gap-4 sm:gap-5 min-[2500px]:gap-7">
             <Link href="#home" className="inline-block w-fit" aria-label="WISAP Medical Home">
               <img
                 src="/medical/Wisap Medical/logo.webp"
@@ -59,14 +59,14 @@ const Footer = () => {
             <Typography
               variant="footer-body"
               color="dark"
-              className="leading-[1.62] font-[family-name:var(--font-tertiary)] max-w-sm"
+              className="leading-[1.62] font-[family-name:var(--font-tertiary)] w-full max-w-full"
             >
               WISAP is a Germany-based medical technology company specializing in precision-engineered surgical instruments and advanced solutions for minimally invasive procedures.
             </Typography>
           </div>
 
           {/* Col 2: Quick Links */}
-          <div className="min-[1300px]:col-span-2 flex flex-col gap-4 min-[2500px]:gap-6">
+          <div className="col-span-1 md:max-[1299px]:col-span-1 min-[1300px]:col-span-2 flex flex-col gap-3.5 sm:gap-4 min-[2500px]:gap-6">
             <Typography variant="footer-heading" color="dark">
               Quick Links
             </Typography>
@@ -85,7 +85,7 @@ const Footer = () => {
           </div>
 
           {/* Col 3: Product */}
-          <div className="min-[1300px]:col-span-2 flex flex-col gap-4 min-[2500px]:gap-6">
+          <div className="col-span-1 md:max-[1299px]:col-span-1 min-[1300px]:col-span-2 flex flex-col gap-3.5 sm:gap-4 min-[2500px]:gap-6">
             <Typography variant="footer-heading" color="dark">
               Product
             </Typography>
@@ -104,7 +104,7 @@ const Footer = () => {
           </div>
 
           {/* Col 4: Contact Us */}
-          <div className="min-[1300px]:col-span-2 flex flex-col gap-4 min-[2500px]:gap-6">
+          <div className="col-span-2 md:max-[1299px]:col-span-1 min-[1300px]:col-span-2 flex flex-col gap-3.5 sm:gap-4 min-[2500px]:gap-6">
             <Typography variant="footer-heading" color="dark">
               Contact Us
             </Typography>
@@ -153,7 +153,7 @@ const Footer = () => {
                 <Typography
                   variant="footer-body"
                   color="dark"
-                  className="group-hover:text-[#4CA42F] transition-colors"
+                  className="group-hover:text-[#4CA42F] transition-colors break-all sm:break-normal"
                 >
                   info@wisap.de
                 </Typography>
@@ -162,7 +162,7 @@ const Footer = () => {
           </div>
 
           {/* Col 5: Stay Updated */}
-          <div className="md:max-[1299px]:col-span-2 min-[1300px]:col-span-3 flex flex-col gap-4 min-[2500px]:gap-6">
+          <div className="col-span-2 md:max-[1299px]:col-span-3 min-[1300px]:col-span-3 flex flex-col gap-3.5 sm:gap-4 min-[2500px]:gap-6">
             <Typography variant="footer-heading" color="dark">
               Stay Updated
             </Typography>
