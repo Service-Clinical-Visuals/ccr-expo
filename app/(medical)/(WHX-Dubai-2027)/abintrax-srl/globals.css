@@ -124,9 +124,9 @@ span { font-size: 0.8125rem; /* 13px */ font-family: var(--font-secondary); }
   .number { font-size: 4.7375rem; }
 }
 
-/* Tablet / Tab Screen (768px - 1023px) */
+/* Tablet / Tab Screen (768px - 1035px) */
 /* Multiplier: ~0.9 */
-@media (min-width: 768px) and (max-width: 1023px) {
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 1.9625rem; /* ~31.4px */ }
   h2 { font-size: 1.5125rem; /* ~24.2px */ }
@@ -142,9 +142,9 @@ span { font-size: 0.8125rem; /* 13px */ font-family: var(--font-secondary); }
   .number { font-size: 5.3375rem; }
 }
 
-/* Laptop Screen (1024px - 1279px) */
+/* Laptop Screen (1036px - 1279px) */
 /* Multiplier: ~0.95 */
-@media (min-width: 1024px) and (max-width: 1279px) {
+@media (min-width: 1036px) and (max-width: 1279px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.075rem; /* ~33.2px */ }
   h2 { font-size: 1.6rem; /* ~25.6px */ }

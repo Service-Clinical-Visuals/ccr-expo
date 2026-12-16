@@ -108,7 +108,7 @@ const Products = () => {
                     </h3>
                     <Link
                       href={product.link}
-                      className="inline-flex items-center gap-1.5 min-[2500px]:gap-3 min-[3800px]:gap-4 text-[#0B3090] hover:text-[#082470] font-semibold text-sm sm:text-base min-[2500px]:text-xl min-[3800px]:text-3xl transition-all duration-300 ease-in-out mt-1 group/link cursor-pointer"
+                      className="inline-flex items-center gap-1.5 min-[2500px]:gap-3 min-[3800px]:gap-4 text-[#0B3090] hover:text-[#082470] font-semibold text-sm sm:text-base min-[1035px]:max-[1500px]:!text-[0.9375rem] min-[2500px]:text-xl min-[3800px]:text-3xl transition-all duration-300 ease-in-out mt-1 group/link cursor-pointer"
                     >
                       <span>View More</span>
                       <img

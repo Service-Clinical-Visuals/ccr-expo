@@ -73,7 +73,7 @@ section {
   box-sizing: border-box;
 }
 
-@media (min-width: 1025px) {
+@media (min-width: 1036px) {
   .custom-container {
     max-width: 92% !important;
   }
@@ -134,16 +134,16 @@ p, .section-text, .body-text {
   p, .section-text { font-size: 15px; }
 }
 
-/* Tablet (768px - 1024px) */
-@media (min-width: 768px) and (max-width: 1024px) {
+/* Tablet (768px - 1035px) */
+@media (min-width: 768px) and (max-width: 1035px) {
   h1, .hero-heading { font-size: 32px; }
   h2, .section-heading { font-size: 26px; }
   h3, .card-heading { font-size: 20px; }
   p, .section-text { font-size: 15.5px; }
 }
 
-/* Laptop (1025px - 1279px) */
-@media (min-width: 1025px) and (max-width: 1279px) {
+/* Laptop (1036px - 1279px) */
+@media (min-width: 1036px) and (max-width: 1279px) {
   h1, .hero-heading { font-size: 34px; }
   h2, .section-heading { font-size: 28px; }
   h3, .card-heading { font-size: 21px; }
@@ -212,19 +212,19 @@ p, .section-text, .body-text {
 /* ---------------------------------------------
    About Section — Vertical Centering for Info Card
 --------------------------------------------- */
-@media (max-width: 1024px) {
+@media (max-width: 1035px) {
   .about-info-card {
     margin-top: -2.5rem;
   }
 }
 
-@media (min-width: 640px) and (max-width: 1024px) {
+@media (min-width: 640px) and (max-width: 1035px) {
   .about-info-card {
     margin-top: -4rem;
   }
 }
 
-@media (min-width: 1025px) {
+@media (min-width: 1036px) {
   .about-info-card {
     margin-top: 0 !important;
     margin-left: -5rem !important;
@@ -308,7 +308,7 @@ p, .section-text, .body-text {
   }
 }
 
-@media (min-width: 1025px) {
+@media (min-width: 1036px) {
   .footer-column-heading {
     font-size: 26px !important;
   }
@@ -349,7 +349,7 @@ p, .section-text, .body-text {
   }
 }
 
-@media (min-width: 1025px) {
+@media (min-width: 1036px) {
   .advance-hover-title {
     font-size: 24px !important;
   }

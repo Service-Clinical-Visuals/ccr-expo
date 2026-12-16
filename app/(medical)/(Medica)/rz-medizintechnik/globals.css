@@ -255,7 +255,7 @@ span {
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1036px) {
   .whoweare-section {
     padding-top: 6rem;
     padding-bottom: 6rem;
@@ -273,7 +273,7 @@ span {
   gap: 2.5rem;
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1036px) {
   .whoweare-grid {
     gap: 3rem;
   }
@@ -311,7 +311,7 @@ span {
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1036px) {
   .whoweare-img-top {
     height: 400px;
   }
@@ -346,7 +346,7 @@ span {
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1036px) {
   .whoweare-img-bottom {
     height: 200px;
   }
@@ -501,9 +501,9 @@ span {
   .header-logo { width: 170px !important; }
 }
 
-/* Tablet / Tab Screen (768px - 1023px) */
+/* Tablet / Tab Screen (768px - 1035px) */
 /* Multiplier: ~0.9 */
-@media (min-width: 768px) and (max-width: 1023px) {
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container {
     max-width: 90%;
   }
@@ -552,9 +552,9 @@ span {
   .header-logo { width: 190px !important; }
 }
 
-/* Laptop Screen (1024px - 1279px) */
+/* Laptop Screen (1036px - 1279px) */
 /* Multiplier: ~0.95 */
-@media (min-width: 1024px) and (max-width: 1279px) {
+@media (min-width: 1036px) and (max-width: 1279px) {
   .custom-container {
     max-width: 90%;
   }

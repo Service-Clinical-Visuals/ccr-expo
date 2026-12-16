@@ -54,7 +54,7 @@ const HMEBenefits = () => {
           <div className="shrink-0 self-start md:self-center">
             <Link
               href="#hme-benefits"
-              className="inline-flex items-center gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6 bg-[#0B3090] hover:bg-[#082470] text-white font-medium px-6 py-2.5 min-[2500px]:px-9 min-[2500px]:py-3.5 min-[3800px]:px-14 min-[3800px]:py-5 rounded-lg min-[2500px]:rounded-xl min-[3800px]:rounded-2xl shadow-sm hover:shadow-lg hover:shadow-[#0B3090]/25 hover:-translate-y-0.5 active:translate-y-0 active:scale-95 text-sm sm:text-base min-[2500px]:text-xl min-[3800px]:text-3xl transition-all duration-300 ease-in-out group cursor-pointer"
+              className="inline-flex items-center gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6 bg-[#0B3090] hover:bg-[#082470] text-white font-medium px-6 py-2.5 min-[2500px]:px-9 min-[2500px]:py-3.5 min-[3800px]:px-14 min-[3800px]:py-5 rounded-lg min-[2500px]:rounded-xl min-[3800px]:rounded-2xl shadow-sm hover:shadow-lg hover:shadow-[#0B3090]/25 hover:-translate-y-0.5 active:translate-y-0 active:scale-95 text-sm sm:text-base min-[1035px]:max-[1500px]:!text-[0.9375rem] min-[2500px]:text-xl min-[3800px]:text-3xl transition-all duration-300 ease-in-out group cursor-pointer"
             >
               <span>Learn More</span>
               <img
@@ -114,7 +114,7 @@ const HMEBenefits = () => {
             <div className="pt-2 min-[2500px]:pt-5 min-[3800px]:pt-8">
               <Link
                 href="#hme-benefits"
-                className="inline-flex items-center justify-center gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6 bg-[#0B3090] hover:bg-[#082470] text-white font-medium px-6 py-3 min-[2500px]:px-9 min-[2500px]:py-4 min-[3800px]:px-14 min-[3800px]:py-6 rounded-[10px] min-[2500px]:rounded-[16px] min-[3800px]:rounded-[22px] shadow-[0_3px_8px_rgba(0,0,0,0.24)] hover:shadow-lg hover:shadow-[#0B3090]/25 hover:-translate-y-0.5 active:translate-y-0 active:scale-95 text-sm sm:text-base min-[2500px]:text-xl min-[3800px]:text-3xl transition-all duration-300 ease-in-out group cursor-pointer"
+                className="inline-flex items-center justify-center gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6 bg-[#0B3090] hover:bg-[#082470] text-white font-medium px-6 py-3 min-[2500px]:px-9 min-[2500px]:py-4 min-[3800px]:px-14 min-[3800px]:py-6 rounded-[10px] min-[2500px]:rounded-[16px] min-[3800px]:rounded-[22px] shadow-[0_3px_8px_rgba(0,0,0,0.24)] hover:shadow-lg hover:shadow-[#0B3090]/25 hover:-translate-y-0.5 active:translate-y-0 active:scale-95 text-sm sm:text-base min-[1035px]:max-[1500px]:!text-[0.9375rem] min-[2500px]:text-xl min-[3800px]:text-3xl transition-all duration-300 ease-in-out group cursor-pointer"
               >
                 <span>Explore HME Provider Benefits</span>
                 <img

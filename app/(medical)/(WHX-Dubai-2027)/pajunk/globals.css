@@ -7,8 +7,8 @@
  *    - Scaled across 8 standardized viewport media queries:
  *      * Mobile Portrait (<480px): ~0.7x scale multiplier
  *      * Mobile Landscape (481px-767px): ~0.8x scale multiplier
- *      * Tablet (768px-1023px): ~0.9x scale multiplier
- *      * Laptop (1024px-1279px): ~0.95x scale multiplier
+ *      * Tablet (768px-1035px): ~0.9x scale multiplier
+ *      * Laptop (1036px -1279px): ~0.95x scale multiplier
  *      * Desktop PC (1280px-2499px): 1.0x standard baseline
  *      * Ultra-wide / 2K-3K (2500px-3799px): ~1.5x scale multiplier
  *      * 4K Ultra-wide (>=3800px): ~2.0x scale multiplier
@@ -161,8 +161,8 @@ span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
   .button { font-size: 0.85rem; /* 13.6px */ }
 }
 
-/* Tablet / Tab Screen (768px - 1023px) - Multiplier: ~0.9 */
-@media (min-width: 768px) and (max-width: 1023px) {
+/* Tablet / Tab Screen (768px - 1035px) - Multiplier: ~0.9 */
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.025rem; /* 32.4px */ }
   h2 { font-size: 1.8rem; /* 28.8px */ }
@@ -177,8 +177,8 @@ span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
   .button { font-size: 0.95rem; /* 15.2px */ }
 }
 
-/* Laptop Screen (1024px - 1279px) - Multiplier: ~0.95 */
-@media (min-width: 1024px) and (max-width: 1279px) {
+/* Laptop Screen (1036px - 1279px) - Multiplier: ~0.95 */
+@media (min-width: 1036px) and (max-width: 1279px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.1375rem; /* 34.2px */ }
   h2 { font-size: 1.9rem; /* 30.4px */ }

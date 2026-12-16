@@ -47,6 +47,10 @@ body {
   --font-tertiary: var(--font-dm-sans, 'DM Sans'), var(--font-inter, 'Inter'), sans-serif;
 }
 
+@theme {
+  --breakpoint-lg: 64.75rem;
+}
+
 @theme inline {
   --color-primary: #4CA42F;
   --color-primary-hover: #3D8625;

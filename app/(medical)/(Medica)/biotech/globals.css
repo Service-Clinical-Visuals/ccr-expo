@@ -102,8 +102,8 @@ span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
   .number { font-size: 6.4rem; }
 }
 
-/* Tablet / Tab Screen (768px - 1025px) */
-@media (min-width: 768px) and (max-width: 1025px) {
+/* Tablet / Tab Screen (768px - 1035px) */
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container { width: 90%; max-width: 90%; }
   h1 { font-size: 2.025rem; /* 32.4px */ }
   h2 { font-size: 1.8rem; /* 28.8px */ }

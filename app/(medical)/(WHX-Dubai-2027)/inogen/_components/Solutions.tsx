@@ -84,7 +84,7 @@ const Solutions = () => {
 
           <Link
             href="#products"
-            className="inline-flex items-center gap-2 min-[2500px]:gap-3.5 min-[3800px]:gap-5 bg-white hover:bg-gray-50 border border-gray-300 hover:border-[#0B3090]/50 text-[#0B3090] text-xs sm:text-sm min-[2500px]:text-lg min-[3800px]:text-2xl font-semibold px-5 py-2.5 min-[2500px]:px-8 min-[2500px]:py-3.5 min-[3800px]:px-12 min-[3800px]:py-5 rounded-lg min-[2500px]:rounded-xl min-[3800px]:rounded-2xl shadow-xs hover:shadow-md hover:-translate-y-0.5 active:translate-y-0 active:scale-95 transition-all duration-300 ease-in-out shrink-0 group cursor-pointer"
+            className="inline-flex items-center gap-2 min-[2500px]:gap-3.5 min-[3800px]:gap-5 bg-white hover:bg-gray-50 border border-gray-300 hover:border-[#0B3090]/50 text-[#0B3090] text-xs sm:text-sm min-[1035px]:max-[1500px]:!text-[0.875rem] min-[2500px]:text-lg min-[3800px]:text-2xl font-semibold px-5 py-2.5 min-[2500px]:px-8 min-[2500px]:py-3.5 min-[3800px]:px-12 min-[3800px]:py-5 rounded-lg min-[2500px]:rounded-xl min-[3800px]:rounded-2xl shadow-xs hover:shadow-md hover:-translate-y-0.5 active:translate-y-0 active:scale-95 transition-all duration-300 ease-in-out shrink-0 group cursor-pointer"
           >
             <span className="text-[#0B3090]">Explore Our Oxygen Solutions</span>
             <img

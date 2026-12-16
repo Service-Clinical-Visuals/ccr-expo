@@ -49,6 +49,10 @@ body {
   --font-secondary: var(--font-outfit, 'Outfit'), ui-sans-serif, system-ui, sans-serif;
 }
 
+@theme {
+  --breakpoint-lg: 64.75rem;
+}
+
 @theme inline {
   --color-primary: #9F0215;
   --color-primary-hover: #7D0110;

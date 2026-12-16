@@ -140,7 +140,7 @@ h1 > *, h2 > *, h3 > *, h4 > *, h5 > *, h6 > * { font-family: inherit !important
   .number { font-size: 6.4rem; }
 }
 
-@media (min-width: 768px) and (max-width: 1023px) {
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.025rem; }
   h2 { font-size: 1.575rem; }
@@ -155,7 +155,7 @@ h1 > *, h2 > *, h3 > *, h4 > *, h5 > *, h6 > * { font-family: inherit !important
   .number { font-size: 7.2rem; }
 }
 
-@media (min-width: 1024px) and (max-width: 1279px) {
+@media (min-width: 1036px) and (max-width: 1279px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.1375rem; }
   h2 { font-size: 1.6625rem; }

@@ -94,7 +94,7 @@ span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
 @media (min-width: 640px) {
   .why-icon-box { width: 110px; height: 95px; }
 }
-@media (min-width: 1024px) {
+@media (min-width: 1036px) {
   .why-icon-box { width: 140px; height: 115px; }
 }
 @media (min-width: 1280px) {
@@ -183,9 +183,9 @@ span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
   .number { font-size: 6.4rem; }
 }
 
-/* Tablet / Tab Screen (768px - 1025px) */
+/* Tablet / Tab Screen (768px - 1035px) */
 /* Multiplier: ~0.9 */
-@media (min-width: 768px) and (max-width: 1025px) {
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.025rem; /* 32.4px */ }
   h2 { font-size: 1.575rem; /* 25.2px */ }

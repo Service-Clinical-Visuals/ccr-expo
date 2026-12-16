@@ -148,8 +148,8 @@ button span, .button span { font-family: inherit !important; }
   .button { font-size: 0.92rem; }
 }
 
-/* Tablet / Tab Screen (768px - 1023px) */
-@media (min-width: 768px) and (max-width: 1023px) {
+/* Tablet / Tab Screen (768px - 1035px) */
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.05rem; /* 32.8px */ }
   h2 { font-size: 1.8rem; /* 28.8px */ }
@@ -163,8 +163,8 @@ button span, .button span { font-family: inherit !important; }
   .button { font-size: 0.95rem; }
 }
 
-/* Laptop Screen (1024px - 1279px) */
-@media (min-width: 1024px) and (max-width: 1279px) {
+/* Laptop Screen (1036px - 1279px) */
+@media (min-width: 1036px) and (max-width: 1279px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.15rem; /* 34.4px */ }
   h2 { font-size: 1.9rem; /* 30.4px */ }

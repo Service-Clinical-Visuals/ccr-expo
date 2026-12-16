@@ -150,7 +150,7 @@ const Header = () => {
             <Link
               href="#contact"
               onClick={(e) => handleScrollTo(e, "contact")}
-              className="bg-[#0B3090] hover:bg-[#082470] text-white font-primary font-medium px-5 py-2.5 min-[2500px]:px-8 min-[2500px]:py-3.5 min-[3800px]:px-12 min-[3800px]:py-5 rounded-lg flex items-center gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6 text-sm lg:text-base min-[2500px]:text-xl min-[3800px]:text-3xl transition-all duration-300 ease-in-out shadow-sm hover:shadow-lg hover:shadow-[#0B3090]/25 hover:-translate-y-0.5 active:translate-y-0 active:scale-95 group cursor-pointer"
+              className="bg-[#0B3090] hover:bg-[#082470] text-white font-primary font-medium px-5 py-2.5 min-[2500px]:px-8 min-[2500px]:py-3.5 min-[3800px]:px-12 min-[3800px]:py-5 rounded-lg flex items-center gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6 text-sm lg:text-base min-[1035px]:max-[1500px]:!text-[0.9375rem] min-[2500px]:text-xl min-[3800px]:text-3xl transition-all duration-300 ease-in-out shadow-sm hover:shadow-lg hover:shadow-[#0B3090]/25 hover:-translate-y-0.5 active:translate-y-0 active:scale-95 group cursor-pointer"
             >
               <span>Get in Touch</span>
               <img

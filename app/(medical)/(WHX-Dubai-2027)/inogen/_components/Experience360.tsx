@@ -51,7 +51,7 @@ const Experience360 = () => {
           <div className="shrink-0 self-start lg:self-center">
             <Link
               href="#experience-360"
-              className="inline-flex items-center gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6 bg-white text-[#0B3090] hover:bg-gray-100 hover:text-[#082470] hover:shadow-xl hover:shadow-black/20 hover:-translate-y-0.5 active:translate-y-0 active:scale-95 font-semibold px-6 py-3 min-[2500px]:px-9 min-[2500px]:py-4 min-[3800px]:px-14 min-[3800px]:py-6 rounded-lg min-[2500px]:rounded-xl min-[3800px]:rounded-2xl shadow-md transition-all duration-300 ease-in-out text-sm sm:text-base min-[2500px]:text-xl min-[3800px]:text-3xl group cursor-pointer"
+              className="inline-flex items-center gap-2.5 min-[2500px]:gap-4 min-[3800px]:gap-6 bg-white text-[#0B3090] hover:bg-gray-100 hover:text-[#082470] hover:shadow-xl hover:shadow-black/20 hover:-translate-y-0.5 active:translate-y-0 active:scale-95 font-semibold px-6 py-3 min-[2500px]:px-9 min-[2500px]:py-4 min-[3800px]:px-14 min-[3800px]:py-6 rounded-lg min-[2500px]:rounded-xl min-[3800px]:rounded-2xl shadow-md transition-all duration-300 ease-in-out text-sm sm:text-base min-[1035px]:max-[1500px]:!text-[0.9375rem] min-[2500px]:text-xl min-[3800px]:text-3xl group cursor-pointer"
             >
               <span>View in 360°</span>
               <img

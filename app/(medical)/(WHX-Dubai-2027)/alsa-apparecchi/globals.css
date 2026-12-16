@@ -257,7 +257,7 @@ span { font-size: 0.875rem; /* 14px */ font-family: var(--font-secondary); }
   }
 }
 
-@media (min-width: 1024px) {
+@media (min-width: 1036px) {
   .responsive-icon-box {
     width: 3.25rem !important;
     height: 3.25rem !important;

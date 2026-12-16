@@ -35,7 +35,7 @@ body {
   /* Breakpoints in px so they sort correctly against min-[2500px] / min-[3800px] variants */
   --breakpoint-sm: 640px;
   --breakpoint-md: 768px;
-  --breakpoint-lg: 1024px;
+  --breakpoint-lg: 1036px;
   --breakpoint-xl: 1280px;
   --breakpoint-2xl: 1536px;
   --color-primary: #2F323A;
@@ -127,8 +127,8 @@ h1 span, h2 span, h3 span, h4 span, h5 span, footer span {
   .number { font-size: 6.4rem; }
 }
 
-/* Tablet / Tab Screen (768px - 1023px) */
-@media (min-width: 768px) and (max-width: 1023px) {
+/* Tablet / Tab Screen (768px - 1035px) */
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 1.875rem; /* 30px */ }
   h2 { font-size: 1.75rem; /* 28px */ }
@@ -144,8 +144,8 @@ h1 span, h2 span, h3 span, h4 span, h5 span, footer span {
   .number { font-size: 7.2rem; }
 }
 
-/* Laptop Screen (1024px - 1279px) */
-@media (min-width: 1024px) and (max-width: 1279px) {
+/* Laptop Screen (1036px - 1279px) */
+@media (min-width: 1036px) and (max-width: 1279px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.0625rem; /* 33px */ }
   h2 { font-size: 1.875rem; /* 30px */ }

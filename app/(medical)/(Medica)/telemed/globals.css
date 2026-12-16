@@ -159,7 +159,7 @@ body {
   height: 14px;
 }
 
-/* Tablet: 640px - 1024px */
+/* Tablet: 640px - 1035px */
 @media (min-width: 640px) {
   .telemed-header-wrapper {
     padding-top: 1rem;
@@ -181,8 +181,8 @@ body {
   }
 }
 
-/* Desktop Laptop: 1025px - 1279px */
-@media (min-width: 1025px) {
+/* Desktop Laptop: 1036px - 1279px */
+@media (min-width: 1036px) {
   .telemed-header-wrapper {
     padding-top: 1.25rem;
   }
@@ -473,7 +473,7 @@ body {
   }
 }
 
-@media (min-width: 1025px) {
+@media (min-width: 1036px) {
   .telemed-hero-section {
     padding-top: 99px; /* Laptop: Header 94px + 5px thin gap */
   }
@@ -646,8 +646,8 @@ h6 span {
   .button { font-size: 0.9375rem; /* 15px */ }
 }
 
-/* Tablet / Tab Screen (768px - 1024px) */
-@media (min-width: 768px) and (max-width: 1024px) {
+/* Tablet / Tab Screen (768px - 1035px) */
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container {
     max-width: 90%;
   }
@@ -664,8 +664,8 @@ h6 span {
   .button { font-size: 1rem; /* 16px */ }
 }
 
-/* Laptop Screen (1025px - 1279px) */
-@media (min-width: 1025px) and (max-width: 1279px) {
+/* Laptop Screen (1036px - 1279px) */
+@media (min-width: 1036px) and (max-width: 1279px) {
   .custom-container {
     max-width: 90%;
   }

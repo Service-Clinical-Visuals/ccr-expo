@@ -274,8 +274,8 @@ h6 span {
   }
 }
 
-/* Tablet / Tab Screen (768px - 1025px) */
-@media (min-width: 768px) and (max-width: 1025px) {
+/* Tablet / Tab Screen (768px - 1035px) */
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container {
     max-width: 90%;
   }

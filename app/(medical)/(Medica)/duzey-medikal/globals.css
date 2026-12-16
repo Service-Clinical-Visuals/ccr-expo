@@ -112,9 +112,9 @@ p span, li span, a span, button span { font-size: inherit; font-family: inherit;
   .number { font-size: 6.4rem; }
 }
 
-/* Tablet / Tab Screen (768px - 1023px) */
+/* Tablet / Tab Screen (768px - 1035px) */
 /* Multiplier: ~0.9 */
-@media (min-width: 768px) and (max-width: 1023px) {
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 1.9rem; }
   h2 { font-size: 1.6rem; }
@@ -129,9 +129,9 @@ p span, li span, a span, button span { font-size: inherit; font-family: inherit;
   .number { font-size: 7.2rem; }
 }
 
-/* Laptop Screen (1024px - 1279px) */
+/* Laptop Screen (1036px - 1279px) */
 /* Multiplier: ~0.95 */
-@media (min-width: 1024px) and (max-width: 1279px) {
+@media (min-width: 1036px) and (max-width: 1279px) {
   .custom-container { max-width: 90%; }
   h1 { font-size: 2.05rem; }
   h2 { font-size: 1.68rem; }

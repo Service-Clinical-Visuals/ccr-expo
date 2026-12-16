@@ -230,9 +230,9 @@ h6 span,
   }
 }
 
-/* Tablet / Tab Screen (768px - 1023px) */
+/* Tablet / Tab Screen (768px - 1035px) */
 /* Multiplier: ~0.9 */
-@media (min-width: 768px) and (max-width: 1023px) {
+@media (min-width: 768px) and (max-width: 1035px) {
   .custom-container {
     max-width: 90%;
   }
@@ -279,9 +279,9 @@ h6 span,
   }
 }
 
-/* Laptop Screen (1024px - 1279px) */
+/* Laptop Screen (1036px - 1279px) */
 /* Multiplier: ~0.95 */
-@media (min-width: 1024px) and (max-width: 1279px) {
+@media (min-width: 1036px) and (max-width: 1279px) {
   .custom-container {
     max-width: 90%;
   }
