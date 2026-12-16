@@ -1,0 +1,331 @@
+/* Fonts (Urbanist as the free stand-in for Gilroy, + Poppins) are loaded via
+   next/font in layout.tsx, which overrides --font-head / --font-body below. */
+/* Scan only this site + shared app folders (keeps build memory low) */
+@import "tailwindcss" source(".");
+@source "../../../_components";
+@source "../../../_context";
+@source "../../../_hooks";
+@import "aos/dist/aos.css";
+
+/* ==========================================================================
+   REDA theme
+   Rule: font sizes live ONLY here (as CSS variables per breakpoint).
+   ========================================================================== */
+
+@layer base {
+  :root {
+    --primary: #DF127F;          /* brand pink: eyebrows, active nav, tabs, buttons */
+    --banner: #111111;           /* banner fallback */
+    --heading: #333333;
+    --body: #3D3D3D;
+    --border: #8F8F8F;
+    --section-bg: #F5F5F5;       /* light grey sections + footer */
+    --font-head: 'Gilroy', 'Urbanist', sans-serif;
+    --font-body: 'Poppins', sans-serif;
+
+    /* Font scale (defaults = mobile portrait) */
+    --fs-header-link: 16px;
+    --fs-btn: 16px;
+    --fs-eyebrow: 13px;
+    --fs-banner-title: 26px;
+    --fs-section-title: 22px;
+    --fs-section-text: 15px;
+    --fs-feature: 18px;
+    --fs-card-title: 20px;
+    --fs-tab: 15px;
+    --fs-footer-title: 20px;
+    --fs-footer-text: 15px;
+  }
+
+  html {
+    overflow-x: clip;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--body);
+    background-color: #ffffff;
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  section[id],
+  footer[id] {
+    scroll-margin-top: 80px;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-head);
+  }
+}
+
+.font-head {
+  font-family: var(--font-head) !important;
+}
+
+.font-body {
+  font-family: var(--font-body) !important;
+}
+
+/* ---------- Container ---------- */
+.custom-container {
+  width: calc(100% - 32px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .custom-container {
+    width: 92%;
+  }
+}
+
+@media (min-width: 1280px) {
+  .custom-container {
+    width: 87.5%; /* 1680 / 1920 */
+  }
+}
+
+/* ---------- Typography classes ---------- */
+.header-link { font-size: var(--fs-header-link); line-height: 1.5; }
+.btn-text { font-size: var(--fs-btn); line-height: 1.2; }
+.eyebrow { font-size: var(--fs-eyebrow); line-height: 1.4; }
+.banner-title { font-size: var(--fs-banner-title); line-height: 1.2; }
+.section-title { font-size: var(--fs-section-title); line-height: 1.22; }
+.section-text { font-size: var(--fs-section-text); line-height: 1.65; }
+.feature-text { font-size: var(--fs-feature); line-height: 1.25; }
+.card-title { font-size: var(--fs-card-title); line-height: 1.3; }
+.tab-text { font-size: var(--fs-tab); line-height: 1.3; }
+.footer-title { font-size: var(--fs-footer-title); line-height: 1.4; }
+.footer-text { font-size: var(--fs-footer-text); line-height: 1.65; }
+
+/* Avoids a single leftover word on the last line of headings */
+@media (max-width: 1279px) {
+  .banner-title,
+  .section-title { text-wrap: balance; }
+}
+
+/* ---------- Breakpoints ---------- */
+
+/* Tablet */
+@media (min-width: 768px) {
+  :root {
+    --fs-header-link: 16px;
+    --fs-btn: 16px;
+    --fs-eyebrow: 14px;
+    --fs-banner-title: 32px;
+    --fs-section-title: 25px;
+    --fs-section-text: 15px;
+    --fs-feature: 18px;
+    --fs-card-title: 20px;
+    --fs-tab: 16px;
+    --fs-footer-title: 21px;
+    --fs-footer-text: 15px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1280px) {
+  :root {
+    --fs-header-link: 15px;
+    --fs-btn: 15px;
+    --fs-eyebrow: 15px;
+    --fs-banner-title: 32px;
+    --fs-section-title: 24px;
+    --fs-section-text: 14px;
+    --fs-feature: 18px;
+    --fs-card-title: 20px;
+    --fs-tab: 15px;
+    --fs-footer-title: 20px;
+    --fs-footer-text: 14px;
+  }
+}
+
+/* Full HD (Figma reference 1920) */
+@media (min-width: 1536px) {
+  :root {
+    --fs-header-link: 17px;
+    --fs-btn: 17px;
+    --fs-eyebrow: 18px;
+    --fs-banner-title: 40px;
+    --fs-section-title: 29px;
+    --fs-section-text: 16px;
+    --fs-feature: 22px;
+    --fs-card-title: 24px;
+    --fs-tab: 18px;
+    --fs-footer-title: 24px;
+    --fs-footer-text: 16px;
+  }
+}
+
+/* Extra Large */
+@media (min-width: 1921px) {
+  :root {
+    --fs-header-link: 20px;
+    --fs-btn: 20px;
+    --fs-eyebrow: 21px;
+    --fs-banner-title: 48px;
+    --fs-section-title: 35px;
+    --fs-section-text: 19px;
+    --fs-feature: 26px;
+    --fs-card-title: 29px;
+    --fs-tab: 21px;
+    --fs-footer-title: 29px;
+    --fs-footer-text: 19px;
+  }
+}
+
+/* 2K */
+@media (min-width: 2560px) {
+  :root {
+    --fs-header-link: 23px;
+    --fs-btn: 23px;
+    --fs-eyebrow: 24px;
+    --fs-banner-title: 54px;
+    --fs-section-title: 39px;
+    --fs-section-text: 22px;
+    --fs-feature: 30px;
+    --fs-card-title: 32px;
+    --fs-tab: 24px;
+    --fs-footer-title: 32px;
+    --fs-footer-text: 22px;
+  }
+}
+
+/* 4K */
+@media (min-width: 3801px) {
+  :root {
+    --fs-header-link: 34px;
+    --fs-btn: 34px;
+    --fs-eyebrow: 36px;
+    --fs-banner-title: 80px;
+    --fs-section-title: 58px;
+    --fs-section-text: 32px;
+    --fs-feature: 44px;
+    --fs-card-title: 48px;
+    --fs-tab: 36px;
+    --fs-footer-title: 48px;
+    --fs-footer-text: 32px;
+  }
+}
+
+/* ---------- Button ----------
+   Rest:  white with a pink outline and only a centred arrow.
+   Hover: fills pink, the arrow slides right and the label appears.
+   Touch screens have no hover, so there the label is always visible. */
+.reda-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  width: 15em;
+  max-width: 100%;
+  height: max(2.25em, 38px);
+  padding: 0 2.6em 0 1.25em;
+  border: 1px solid var(--primary);
+  border-radius: 1.3em;
+  background-color: #ffffff;
+  color: var(--primary);
+  font-family: var(--font-head);
+  font-weight: 800;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s, border-radius 0.3s;
+}
+
+.reda-btn--md { width: 11.8em; }
+.reda-btn--sm { --arrow-inset: 1.2em; width: 9.6em; padding-left: 0.9em; }
+.reda-btn--rounded { border-radius: 0.5em; }
+
+.reda-btn__label {
+  opacity: 0;
+  transform: translateX(-0.5em);
+  transition: opacity 0.25s, transform 0.3s;
+}
+
+.reda-btn__arrow {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 1.1em;
+  height: 1.1em;
+  transform: translate(-50%, -50%);
+  transition: left 0.3s ease;
+}
+
+@media (hover: hover) {
+  .reda-btn:hover {
+    background-color: var(--primary);
+    color: #ffffff;
+  }
+  .reda-btn:hover:not(.reda-btn--pill) { border-radius: 0.5em; }
+  .reda-btn:hover .reda-btn__label { opacity: 1; transform: none; }
+  .reda-btn:hover .reda-btn__arrow { left: calc(100% - var(--arrow-inset, 1.6em)); }
+}
+
+.reda-btn:focus-visible {
+  background-color: var(--primary);
+  color: #ffffff;
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+.reda-btn:focus-visible .reda-btn__label { opacity: 1; transform: none; }
+.reda-btn:focus-visible .reda-btn__arrow { left: calc(100% - var(--arrow-inset, 1.6em)); }
+
+@media (hover: none) {
+  .reda-btn__label { opacity: 1; transform: none; }
+  .reda-btn__arrow { left: calc(100% - var(--arrow-inset, 1.6em)); }
+}
+
+/* ---------- Section backgrounds ---------- */
+/* Shield artwork: below the text on phones, beside it on tablets, full-bleed on desktop */
+.reda-bg-quality {
+  position: absolute;
+  inset: auto 0 0 0;
+  height: min(100vw, 420px);
+  background: url("/medical/reda/bg1.webp") right bottom / auto 100% no-repeat;
+  -webkit-mask-image: linear-gradient(to bottom, transparent, #000 25%);
+  mask-image: linear-gradient(to bottom, transparent, #000 25%);
+}
+
+/* Tablet: sized by width so the shield stays clear of the text column */
+@media (min-width: 768px) {
+  .reda-bg-quality {
+    inset: 0 0 0 40%; /* crops the purple corner of the artwork */
+    height: 47vw;
+    margin-block: auto;
+    -webkit-mask-image: linear-gradient(to bottom, transparent, #000 25%, #000 85%, transparent);
+    mask-image: linear-gradient(to bottom, transparent, #000 25%, #000 85%, transparent);
+  }
+}
+
+@media (min-width: 1024px) {
+  .reda-bg-quality {
+    inset: 0;
+    height: auto;
+    background-size: cover;
+    background-position: right 40%;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+.reda-bg-note {
+  background: #B3037A url("/medical/reda/bg2.webp") 60% center / cover no-repeat;
+}
+
+@media (min-width: 1024px) {
+  .reda-bg-note { background-position: left center; }
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
