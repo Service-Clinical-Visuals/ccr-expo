@@ -1,0 +1,330 @@
+/* Font (DM Sans) is loaded via next/font in layout.tsx, which overrides
+   --font-head / --font-body below. */
+/* Scan only this site + shared app folders (keeps build memory low) */
+@import "tailwindcss" source(".");
+@source "../../../_components";
+@source "../../../_context";
+@source "../../../_hooks";
+@import "aos/dist/aos.css";
+
+/* ==========================================================================
+   RG Medical theme
+   Rule: font sizes live ONLY here (as CSS variables per breakpoint).
+   ========================================================================== */
+
+@layer base {
+  :root {
+    --primary: #D01A25;          /* brand red: buttons, accents, header panel, red sections, footer panel */
+    --primary-soft: var(--primary);
+    --banner: #1B3F7A;           /* banner fallback */
+    --heading: #222222;
+    --body: #4A4A4A;
+    --line: #DADADA;
+    --section-bg: #F5F5F5;       /* light grey sections */
+    --footer-bg: #F7F7F7;
+    --font-head: 'DM Sans', sans-serif;
+    --font-body: 'DM Sans', sans-serif;
+
+    /* Font scale (defaults = mobile portrait) */
+    --fs-header-link: 16px;
+    --fs-btn: 14px;
+    --fs-banner-title: 28px;
+    --fs-section-title: 22px;
+    --fs-section-text: 14px;
+    --fs-tagline: 20px;
+    --fs-card-title: 18px;
+    --fs-feature-title: 17px;
+    --fs-feature-text: 14px;
+    --fs-catalog: 15px;
+    --fs-footer-title: 18px;
+    --fs-footer-text: 14px;
+  }
+
+  html {
+    overflow-x: clip;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-body);
+    color: var(--body);
+    background-color: #ffffff;
+    overflow-x: clip;
+    margin: 0;
+  }
+
+  section[id],
+  footer[id] {
+    scroll-margin-top: 72px;
+  }
+
+  @media (min-width: 1280px) {
+    section[id],
+    footer[id] {
+      scroll-margin-top: 4.4vw;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-head);
+  }
+}
+
+.font-head {
+  font-family: var(--font-head) !important;
+}
+
+.font-body {
+  font-family: var(--font-body) !important;
+}
+
+/* ---------- Container ---------- */
+.custom-container {
+  width: calc(100% - 32px);
+  margin-left: auto;
+  margin-right: auto;
+}
+
+@media (min-width: 768px) {
+  .custom-container {
+    width: 92%;
+  }
+}
+
+@media (min-width: 1280px) {
+  .custom-container {
+    width: 87.5%; /* 1680 / 1920 */
+  }
+}
+
+/* ---------- Typography classes ---------- */
+.header-link { font-size: var(--fs-header-link); line-height: 1.5; }
+.btn-text { font-size: var(--fs-btn); line-height: 1.2; }
+.banner-title { font-size: var(--fs-banner-title); line-height: 1.25; }
+.section-title { font-size: var(--fs-section-title); line-height: 1.3; }
+.section-text { font-size: var(--fs-section-text); line-height: 1.7; }
+.tagline-text { font-size: var(--fs-tagline); line-height: 1.4; }
+.card-title { font-size: var(--fs-card-title); line-height: 1.3; }
+.feature-title { font-size: var(--fs-feature-title); line-height: 1.3; }
+.feature-text { font-size: var(--fs-feature-text); line-height: 1.5; }
+.catalog-text { font-size: var(--fs-catalog); line-height: 1.3; }
+.footer-title { font-size: var(--fs-footer-title); line-height: 1.4; }
+.footer-text { font-size: var(--fs-footer-text); line-height: 1.6; }
+
+/* Avoids a single leftover word on the last line of headings */
+@media (max-width: 1279px) {
+  .banner-title,
+  .section-title,
+  .tagline-text { text-wrap: balance; }
+}
+
+/* ---------- Breakpoints ---------- */
+
+/* Tablet */
+@media (min-width: 768px) {
+  :root {
+    --fs-header-link: 16px;
+    --fs-btn: 15px;
+    --fs-banner-title: 36px;
+    --fs-section-title: 26px;
+    --fs-section-text: 15px;
+    --fs-tagline: 24px;
+    --fs-card-title: 19px;
+    --fs-feature-title: 18px;
+    --fs-feature-text: 14px;
+    --fs-catalog: 16px;
+    --fs-footer-title: 19px;
+    --fs-footer-text: 15px;
+  }
+}
+
+/* Desktop */
+@media (min-width: 1280px) {
+  :root {
+    --fs-header-link: 14px;
+    --fs-btn: 14px;
+    --fs-banner-title: 34px;
+    --fs-section-title: 24px;
+    --fs-section-text: 13px;
+    --fs-tagline: 24px;
+    --fs-card-title: 18px;
+    --fs-feature-title: 17px;
+    --fs-feature-text: 13px;
+    --fs-catalog: 15px;
+    --fs-footer-title: 16px;
+    --fs-footer-text: 14px;
+  }
+}
+
+/* Full HD (Figma reference 1920) */
+@media (min-width: 1536px) {
+  :root {
+    --fs-header-link: 17px;
+    --fs-btn: 17px;
+    --fs-banner-title: 46px;
+    --fs-section-title: 34px;
+    --fs-section-text: 16px;
+    --fs-tagline: 34px;
+    --fs-card-title: 23px;
+    --fs-feature-title: 23px;
+    --fs-feature-text: 16px;
+    --fs-catalog: 20px;
+    --fs-footer-title: 20px;
+    --fs-footer-text: 17px;
+  }
+}
+
+/* Extra Large */
+@media (min-width: 1921px) {
+  :root {
+    --fs-header-link: 20px;
+    --fs-btn: 20px;
+    --fs-banner-title: 54px;
+    --fs-section-title: 40px;
+    --fs-section-text: 19px;
+    --fs-tagline: 40px;
+    --fs-card-title: 27px;
+    --fs-feature-title: 27px;
+    --fs-feature-text: 19px;
+    --fs-catalog: 23px;
+    --fs-footer-title: 24px;
+    --fs-footer-text: 20px;
+  }
+}
+
+/* 2K */
+@media (min-width: 2560px) {
+  :root {
+    --fs-header-link: 24px;
+    --fs-btn: 24px;
+    --fs-banner-title: 62px;
+    --fs-section-title: 46px;
+    --fs-section-text: 22px;
+    --fs-tagline: 46px;
+    --fs-card-title: 31px;
+    --fs-feature-title: 31px;
+    --fs-feature-text: 22px;
+    --fs-catalog: 27px;
+    --fs-footer-title: 28px;
+    --fs-footer-text: 23px;
+  }
+}
+
+/* 4K */
+@media (min-width: 3801px) {
+  :root {
+    --fs-header-link: 34px;
+    --fs-btn: 34px;
+    --fs-banner-title: 92px;
+    --fs-section-title: 68px;
+    --fs-section-text: 32px;
+    --fs-tagline: 68px;
+    --fs-card-title: 46px;
+    --fs-feature-title: 46px;
+    --fs-feature-text: 32px;
+    --fs-catalog: 40px;
+    --fs-footer-title: 40px;
+    --fs-footer-text: 34px;
+  }
+}
+
+/* ---------- Button ----------
+   Outline pill with a label and a diagonal arrow; fills red on hover.
+   --light is the white-outline variant used on dark / red backgrounds. */
+.rg-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75em;
+  min-height: 38px;
+  padding: 0.6em 1.3em;
+  border: 1px solid var(--primary);
+  border-radius: 999px;
+  background-color: #ffffff;
+  color: var(--heading);
+  font-family: var(--font-head);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.rg-btn__arrow {
+  width: 1em;
+  height: 1em;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+}
+
+.rg-btn--light {
+  border-color: #ffffff;
+  background-color: transparent;
+  color: #ffffff;
+}
+
+.rg-btn--solid {
+  background-color: var(--primary);
+  border-color: #ffffff;
+  color: #ffffff;
+}
+
+@media (hover: hover) {
+  .rg-btn:hover {
+    background-color: var(--primary);
+    color: #ffffff;
+  }
+  .rg-btn--light:hover,
+  .rg-btn--solid:hover {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: var(--primary);
+  }
+  .rg-btn:hover .rg-btn__arrow { transform: translate(2px, -2px); }
+}
+
+.rg-btn:focus-visible {
+  outline: 2px solid var(--primary);
+  outline-offset: 3px;
+}
+
+.rg-btn--light:focus-visible,
+.rg-btn--solid:focus-visible {
+  outline-color: #ffffff;
+}
+
+/* ---------- Section backgrounds ---------- */
+/* Honeycomb outline pattern on the red 360° section */
+.rg-bg-hex {
+  background-color: var(--primary-soft);
+  background-image:
+    radial-gradient(ellipse at 70% 30%, rgba(255, 255, 255, 0.08), transparent 60%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='52' height='90' viewBox='0 0 52 90'%3E%3Cpath d='M26 0L52 15V45L26 60L0 45V15ZM26 60V90' fill='none' stroke='%23ffffff' stroke-opacity='0.1'/%3E%3Ccircle cx='26' cy='60' r='2' fill='%23ffffff' fill-opacity='0.08'/%3E%3C/svg%3E");
+  background-size: auto, max(52px, 5vw) auto;
+}
+
+/* Slanted red panel on the right of the header and footer */
+.rg-slant-header {
+  clip-path: polygon(48px 0, 100% 0, 100% 100%, 0 100%);
+}
+
+@media (min-width: 1280px) {
+  .rg-slant-header {
+    clip-path: polygon(3vw 0, 100% 0, 100% 100%, 0 100%);
+  }
+}
+
+.rg-slant-footer {
+  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0 100%);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
